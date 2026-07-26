@@ -1,77 +1,50 @@
 # Gitmatica
 
-Gitmatica is a client-side [Litematica](https://github.com/sakura-ryoko/litematica)
-addon that brings Git-backed version control to Minecraft builds. A Gitmatica
-project stores a build as semantic chunk data and gives it familiar version
-control workflows without requiring you to work at the command line.
+Gitmatica is a client-side Litematica addon that brings version control to
+Minecraft builds. It lets you save versions of a build, inspect changes, try
+ideas on branches, and return to an earlier state without using Git commands.
 
 > [!WARNING]
-> Gitmatica is currently alpha software. Back up important worlds before using
-> operations that restore, discard, or clear blocks.
+> Gitmatica `0.1.0-alpha` is early testing software. Back up important worlds
+> and schematics before using actions that change blocks or entities.
 
-## Features
+## Install
 
-- Save named versions of a build with titles and descriptions.
-- Inspect commit history and compare blocks, block states, entities, and
-  inventories.
-- Create, switch, rename, delete, and merge branches.
-- Restore an earlier version or load it as a schematic overlay only.
-- Export a version as a Litematica schematic.
-- Push to and pull from a remote Git repository.
-- Recover safely from interrupted project operations.
-- Work in singleplayer and on compatible Servux servers.
+1. Install Fabric Loader for Minecraft 26.2.
+2. Install Litematica 0.28.3 and MaLiLib 0.29.2.
+3. Download Gitmatica from the
+   [latest release](https://github.com/Arnavpmr/gitmatica/releases/latest) and
+   place the JAR in your instance's `mods` folder.
 
-## Requirements
+## Create your first project
 
-The current source targets:
+1. Enter a world and make a simple Litematica area selection around your build.
+2. Open Litematica's **Save Schematic** screen.
+3. Select **Create Project** and give the project a name.
+4. Continue building inside the tracked area.
+5. Open the Gitmatica Project Manager and select **Save Version**.
 
-| Dependency | Version |
-| --- | --- |
-| Minecraft | 26.2 |
-| Fabric Loader | 0.19.3 or newer |
-| Litematica | 0.28.3 |
-| MaLiLib | 0.29.2 |
+Add a short title and, if useful, a description for each version. You can reopen
+projects from **Project Browser** in the Litematica main menu.
 
-Gitmatica is client-side. Litematica and MaLiLib must be installed alongside it.
+## Core features
 
-## Getting started
+- Track one or more selected areas as a project.
+- Save named versions and browse their history.
+- Inspect changes to blocks, block states, inventories, and entities.
+- Load an older version as an overlay or restore it to the world.
+- Create and merge branches, or export a version as a `.litematic` file.
 
-1. Install Fabric Loader, Litematica, MaLiLib, and Gitmatica in the same
-   Minecraft instance.
-2. Enter a world and create a simple Litematica area selection around the build
-   you want to track.
-3. Open Litematica's schematic-save screen and choose **Create Project**.
-4. Name the project. Gitmatica captures the selected area as its first version
-   and opens the Project Manager.
-5. Use **Save Version** after making changes. Add a concise title and an
-   optional description.
+## Important to know
 
-The Litematica main menu includes a **Project Browser** button for reopening
-projects. Project repositories are stored under
-`.minecraft/gitmatica-projects/`.
+- Load the entire tracked area before saving or changing the world.
+- Singleplayer has full access to block and entity data. Multiplayer needs
+  compatible Servux support for the same fidelity.
+- Some visible controls are not part of this alpha. See
+  [Alpha Notes](Alpha-Notes) for the current boundaries.
 
-Before restoring a version, switching branches, discarding changes, or clearing
-an area, make sure the entire tracked area is loaded. These operations can
-physically change blocks and entities in the world.
+## Learn more
 
-## Building from source
-
-Gitmatica requires JDK 25. From the repository root:
-
-```sh
-./gradlew build
-./gradlew integrationTest
-```
-
-The installable JAR is produced in `build/libs/`. Development run
-configurations for VS Code prepare Fabric Loom and start Minecraft with
-Gitmatica, Litematica, and MaLiLib on the classpath.
-
-## Feedback and development
-
-- [Source code](https://github.com/Arnavpmr/gitmatica)
-- [Issue tracker](https://github.com/Arnavpmr/gitmatica/issues)
-- [Test harness documentation](https://github.com/Arnavpmr/gitmatica/blob/main/harness/README.md)
-
-Gitmatica is licensed under the
-[GNU Lesser General Public License v3.0](https://github.com/Arnavpmr/gitmatica/blob/main/LICENSE.txt).
+- [Using Gitmatica](Using-Gitmatica) — the main workflows
+- [Alpha Notes](Alpha-Notes) — compatibility, safety, and current limitations
+- [Report an issue](https://github.com/Arnavpmr/gitmatica/issues)
