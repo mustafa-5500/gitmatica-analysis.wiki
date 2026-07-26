@@ -6,7 +6,7 @@ project stores a build as semantic chunk data and gives it familiar version
 control workflows without requiring you to work at the command line.
 
 > [!WARNING]
-> Gitmatica is currently alpha software. Back up important worlds before using
+> Gitmatica is currently alpha software. Back up important worlds or schematics before using
 > operations that restore, discard, or clear blocks.
 
 ## Features
