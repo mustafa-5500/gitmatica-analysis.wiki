@@ -20,7 +20,7 @@ determine which project you are currently working on.
 Gitmatica projects have a **G** icon, while regular Litematica placements have
 an **L** icon. These icons appear in both **Loaded Schematics** and
 **Schematic Placements**. Focusing an **L** placement gives you standard
-Litematica features and behavior only.
+Litematica features and behavior only as it is a standard Litematica placement.
 
 ## Save and inspect versions
 
