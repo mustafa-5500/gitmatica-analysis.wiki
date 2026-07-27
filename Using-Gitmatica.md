@@ -14,9 +14,8 @@ in **Project Browser** and are stored in `.minecraft/gitmatica-projects/`.
 
 ## Focus the active placement
 
-Opening a project does not make it active. In **Schematic Placements**, select
-its placement so it is focused; Gitmatica uses the focused placement to
-determine which project you are working with.
+In **Schematic Placements**, select the placement of your desired project so it is focused; Gitmatica uses the focused placement to
+determine which project you are currently working on.
 
 Gitmatica projects have a **G** icon, while regular Litematica placements have
 an **L** icon. These icons appear in both **Loaded Schematics** and
