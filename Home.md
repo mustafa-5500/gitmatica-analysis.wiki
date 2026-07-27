@@ -5,8 +5,8 @@ Minecraft builds. It lets you save versions of a build, inspect changes, try
 ideas on branches, and return to an earlier state without using Git commands.
 
 > [!WARNING]
-> Gitmatica `0.1.0-alpha` is early testing software. Back up important worlds
-> and schematics before using actions that change blocks or entities.
+> Gitmatica `0.1.0-alpha` is in an early phase. Back up important worlds
+> and schematics before invoking operations that change blocks or entities.
 
 ## Install
 
@@ -18,14 +18,31 @@ ideas on branches, and return to an earlier state without using Git commands.
 
 ## Create your first project
 
-1. Enter a world and make a simple Litematica area selection around your build.
-2. Open Litematica's **Save Schematic** screen.
-3. Select **Create Project** and give the project a name.
-4. Continue building inside the tracked area.
-5. Open the Gitmatica Project Manager and select **Save Version**.
+Gitmatica creates a project from your current Litematica area selection. Choose
+the path that matches your build.
 
-Add a short title and, if useful, a description for each version. You can reopen
-projects from **Project Browser** in the Litematica main menu.
+### From an area selection
+
+1. Make a simple Litematica area selection around the build.
+2. Open **Save Schematic** and select **Create Project**.
+3. Enter a project name and confirm.
+
+### From an existing `.litematic`
+
+1. Paste the schematic into the world and keep its placement selected.
+2. In the Litematica menu, set **Area Selection Mode** to **Normal**.
+3. Open **Area Selection browser** and select **From Placement** to create a
+   matching area selection.
+4. Open **Area Editor**, then select **Save Schematic** → **Create Project**.
+5. Enter a project name and select **OK**, or press **Enter**.
+
+Keep the original placement loaded and selected until the Project Manager
+opens. Once it does, the project is ready and you can unload the original
+`.litematic`.
+
+Continue building inside the tracked area and select **Save Version** when you
+want to record a change. You can reopen projects from **Project Browser** in the
+Litematica main menu.
 
 ## Core features
 

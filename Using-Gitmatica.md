@@ -11,6 +11,9 @@ To create a project:
 2. Open Litematica's **Save Schematic** screen.
 3. Select **Create Project**, enter a name, and confirm.
 
+To convert an existing `.litematic`, follow the
+[From an existing `.litematic`](Home#from-an-existing-litematic) steps first.
+
 Gitmatica captures the selection as the first version. Existing projects appear
 in **Project Browser** and are stored in `.minecraft/gitmatica-projects/`.
 
