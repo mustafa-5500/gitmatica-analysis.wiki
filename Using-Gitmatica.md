@@ -18,8 +18,8 @@ Select **Save Version** after changing the build. Give the version a short title
 and an optional description.
 
 The Project Manager lists versions newest first. Select one to read its details.
-Use **View Changes** to inspect changed blocks, block states, inventories, and
-entities in the tracked area.
+Use **View Changes** to inspect changed blocks, block states, and inventories
+in the tracked area.
 
 ## Load or restore a version
 
@@ -44,8 +44,6 @@ Save or discard current changes before switching or merging.
 ## Update, export, or clean up a project
 
 - **Project Editor** changes the placement origin and tracked sub-regions.
-- **Update Areas** replaces the tracked regions with the current Litematica
-  selection.
 - **Export** exports the selected version as a `.litematic` to Litematica's
   schematics folder.
 - **Discard Changes** restores the tracked area to the current version.
