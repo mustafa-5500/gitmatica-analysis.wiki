@@ -24,6 +24,9 @@ On multiplayer servers, compatible Servux support and Litematica's
 falls back to commands when the player has permission; that fallback changes
 block states only and omits inventories, block entity data, and entities.
 
+When using Servux, **Discard Changes** may be unreliable while a build is
+active. Use **Clear Area** first, then **Discard Changes**.
+
 ## Safety
 
 - Back up important worlds, schematics, and `.minecraft/gitmatica-projects/`.

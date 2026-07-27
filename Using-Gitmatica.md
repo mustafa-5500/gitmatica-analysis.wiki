@@ -46,11 +46,25 @@ Save or discard current changes before switching or merging.
 - **Project Editor** changes the placement origin and tracked sub-regions.
 - **Update Areas** replaces the tracked regions with the current Litematica
   selection.
-- **Export** writes the selected version to Litematica's schematics folder.
-- **Discard Changes** restores the tracked area to the active version.
-- **Clear Area** removes tracked blocks and entities from the world.
+- **Export** exports the selected version as a `.litematic` to Litematica's
+  schematics folder.
+- **Discard Changes** restores the tracked area to the current version.
+- **Clear Area** removes all tracked blocks and entities from the world.
+
+> [!CAUTION]
+> On multiplayer with Servux, **Discard Changes** may be unreliable while a
+> build is active. Use **Clear Area** first, then **Discard Changes**.
 
 Discarding, clearing, and restoring are destructive. Keep world backups while
 testing the alpha.
+
+## Configure Gitmatica
+
+With Mod Menu installed, open **Mods** → **Gitmatica** → **Configure**. You can
+also open a Litematica or MaLiLib config screen and select **Gitmatica** from the
+top-right config switcher.
+
+Use **Generic** for warning and debug options, or **Hotkeys** to configure
+Gitmatica shortcuts.
 
 [Back to Home](Home) · [Alpha Notes](Alpha-Notes)

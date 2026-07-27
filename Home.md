@@ -26,8 +26,9 @@ either method below, then follow the shared project steps.
 **Manually**
 
 1. Set **Area Selection Mode** to **Simple** for one box, or **Normal** for
-   multiple sub-regions.
-2. Use Litematica's selection tool to define every area you want tracked.
+   defining multiple sub-regions.
+2. Use Litematica's selection tool to define the area(s) of your build you want
+   tracked.
 3. If using Normal mode, ensure the finished selection is selected in
    **Area Selection browser**.
 
@@ -38,15 +39,15 @@ either method below, then follow the shared project steps.
 3. Open **Area Selection browser** and select **From Placement**. Leave the
    newly created selection selected.
 
-### Create the project
+### Create the project from selection
 
 1. From the Litematica menu, open **Area Editor**.
 2. Select **Save Schematic**, then **Create Project**.
 3. Enter a project name and select **OK**, or press **Enter**.
 
-The Project Manager opens when Gitmatica has captured the first version and the
-project is ready. When converting a `.litematic`, keep its original placement
-loaded and selected until this screen appears; you can then unload it.
+The Project Manager opens when Gitmatica has captured the first version. When
+converting a `.litematic`, keep its original placement loaded and selected
+until the manager lists the `init` version; you can then unload it.
 
 Continue building inside the tracked area and select **Save Version** when you
 want to record a change. You can reopen projects from **Project Browser** in the
@@ -67,6 +68,8 @@ Litematica main menu.
   compatible Servux support for the same fidelity.
 - Some visible controls are not part of this alpha. See
   [Alpha Notes](Alpha-Notes) for the current boundaries.
+- Open Gitmatica's config page through **Mods** → **Gitmatica** →
+  **Configure**, or select Gitmatica from MaLiLib's config switcher.
 
 ## Learn more
 
