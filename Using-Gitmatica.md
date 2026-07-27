@@ -7,7 +7,8 @@ Litematica's main menu, then select a project to open its Project Manager.
 
 To create a project:
 
-1. Make a simple Litematica area selection around the build.
+1. Make a Litematica area selection around the build: use **Simple** mode for
+   one box or **Normal** for multiple sub-regions.
 2. Open Litematica's **Save Schematic** screen.
 3. Select **Create Project**, enter a name, and confirm.
 

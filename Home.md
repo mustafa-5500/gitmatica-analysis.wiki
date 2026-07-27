@@ -23,8 +23,10 @@ are currently two supported ways to do this.
 
 ### From an area selection
 
-1. In the Litematica menu, set **Area Selection Mode** to **Simple**.
-2. Use Litematica's selection tool to set both corners around the build.
+1. In the Litematica menu, set **Area Selection Mode** to **Simple** for one
+   selection box, or **Normal** for multiple sub-regions.
+2. Use Litematica's selection tool to set both corners of every area you want
+   Gitmatica to track.
 3. Return to the Litematica menu and open **Area Editor**.
 4. Select **Save Schematic**, then **Create Project**.
 5. Enter a project name and select **OK**, or press **Enter**.
