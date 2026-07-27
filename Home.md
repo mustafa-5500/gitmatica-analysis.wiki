@@ -47,7 +47,7 @@ either method below, then follow the shared project steps.
 
 The Project Manager opens when Gitmatica has captured the first version. When
 converting a `.litematic`, keep its original placement loaded and selected
-until the manager lists the `init` version; you can then unload it.
+until the manager lists the first version `Created Project`; you can then unload it.
 
 Continue building inside the tracked area and select **Save Version** when you
 want to record a change. You can reopen projects from **Project Browser** in the
