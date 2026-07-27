@@ -8,7 +8,6 @@ unexpected behavior through the
 
 - Minecraft 26.2
 - Fabric Loader 0.19.3 or newer
-- Litematica 0.28.3
 - MaLiLib 0.29.2
 
 Gitmatica is client-side, but its world-changing actions still need authority to
