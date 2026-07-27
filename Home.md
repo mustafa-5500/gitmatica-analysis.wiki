@@ -23,7 +23,7 @@ migration is needed.
 
 ## Create your first project
 
-Gitmatica starts from an active Litematica area selection. Define it using
+Project creation starts from an active Litematica area selection. Define it using
 either method below, then follow the shared project steps.
 
 ### Define the tracked area
