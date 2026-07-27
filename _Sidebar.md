@@ -1,3 +1,0 @@
-- [Home](Home)
-- [Using Gitmatica](Using-Gitmatica)
-- [Alpha Notes](Alpha-Notes)
