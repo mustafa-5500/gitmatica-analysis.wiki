@@ -52,7 +52,7 @@ Save or discard current changes before switching or merging.
 - **Clear Area** removes all tracked blocks and entities from the world.
 
 > [!CAUTION]
-> On multiplayer with Servux, **Discard Changes** may be unreliable while a
+> On a server, **Discard Changes** is unreliable while a
 > build is active. Use **Clear Area** first, then **Discard Changes**.
 
 Discarding, clearing, and restoring are destructive. Keep world backups while
@@ -62,7 +62,7 @@ testing the alpha.
 
 With Mod Menu installed, open **Mods** → **Gitmatica** → **Configure**. You can
 also open a Litematica or MaLiLib config screen and select **Gitmatica** from the
-top-right config switcher.
+top-right dropdown.
 
 Use **Generic** for warning and debug options, or **Hotkeys** to configure
 Gitmatica shortcuts.
