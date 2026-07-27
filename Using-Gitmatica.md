@@ -12,6 +12,17 @@ manually or from an existing `.litematic`, then
 Gitmatica captures the selection as the first version. Existing projects appear
 in **Project Browser** and are stored in `.minecraft/gitmatica-projects/`.
 
+## Focus the active placement
+
+Opening a project does not make it active. In **Schematic Placements**, select
+its placement so it is focused; Gitmatica uses the focused placement to
+determine which project you are working with.
+
+Gitmatica projects have a **G** icon, while regular Litematica placements have
+an **L** icon. These icons appear in both **Loaded Schematics** and
+**Schematic Placements**. Focusing an **L** placement gives you standard
+Litematica features and behavior only.
+
 ## Save and inspect versions
 
 Select **Save Version** after changing the build. Give the version a short title
