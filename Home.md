@@ -18,14 +18,16 @@ ideas on branches, and return to an earlier state without using Git commands.
 
 ## Create your first project
 
-Gitmatica creates a project from your current Litematica area selection. Choose
-the path that matches your build.
+Gitmatica creates a project from your current Litematica area selection. There
+are currently two supported ways to do this.
 
 ### From an area selection
 
-1. Make a simple Litematica area selection around the build.
-2. Open **Save Schematic** and select **Create Project**.
-3. Enter a project name and confirm.
+1. In the Litematica menu, set **Area Selection Mode** to **Simple**.
+2. Use Litematica's selection tool to set both corners around the build.
+3. Return to the Litematica menu and open **Area Editor**.
+4. Select **Save Schematic**, then **Create Project**.
+5. Enter a project name and select **OK**, or press **Enter**.
 
 ### From an existing `.litematic`
 
@@ -36,9 +38,9 @@ the path that matches your build.
 4. Open **Area Editor**, then select **Save Schematic** → **Create Project**.
 5. Enter a project name and select **OK**, or press **Enter**.
 
-Keep the original placement loaded and selected until the Project Manager
-opens. Once it does, the project is ready and you can unload the original
-`.litematic`.
+The Project Manager opens when Gitmatica has captured the first version and the
+project is ready. When converting a `.litematic`, keep its original placement
+loaded and selected until this screen appears; you can then unload it.
 
 Continue building inside the tracked area and select **Save Version** when you
 want to record a change. You can reopen projects from **Project Browser** in the
