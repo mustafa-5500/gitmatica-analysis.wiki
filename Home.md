@@ -59,9 +59,7 @@ unload it.
 
 Continue building inside the tracked area and select **Save Version** when you
 want to record a change. You can reopen projects from **Project Browser** in the
-Litematica main menu. After opening one, [focus its **G** placement in
-**Schematic Placements**](Using-Gitmatica#focus-the-active-placement) before
-using Gitmatica features.
+Litematica main menu.
 
 ## Core features
 
