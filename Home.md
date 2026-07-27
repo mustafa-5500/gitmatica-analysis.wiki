@@ -1,8 +1,8 @@
 # Gitmatica
 
-Gitmatica is a client-side Litematica addon that brings version control to
-Minecraft builds. It lets you save versions of a build, inspect changes, try
-ideas on branches, and return to an earlier state without using Git commands.
+Gitmatica is a drop-in replacement for Litematica that brings version control
+to Minecraft builds. It lets you save versions, inspect changes, try ideas on
+branches, and return to an earlier state without using Git commands.
 
 > [!WARNING]
 > Gitmatica `0.1.0-alpha` is in an early phase. Back up important worlds
@@ -12,9 +12,14 @@ ideas on branches, and return to an earlier state without using Git commands.
 
 1. Install Fabric Loader for Minecraft 26.2.
 2. Install MaLiLib 0.29.2.
-3. Download Gitmatica from the
+3. Remove or disable Litematica. Gitmatica replaces it, so do not load both
+   mods together.
+4. Download Gitmatica from the
    [latest release](https://github.com/Arnavpmr/gitmatica/releases/latest) and
    place the JAR in your instance's `mods` folder.
+
+Gitmatica automatically uses your existing Litematica configuration, so no
+migration is needed.
 
 ## Create your first project
 
@@ -47,7 +52,8 @@ either method below, then follow the shared project steps.
 
 The Project Manager opens when Gitmatica has captured the first version. When
 converting a `.litematic`, keep its original placement loaded and selected
-until the manager lists the first version `Created Project`; you can then unload it.
+until the manager lists the first version, `Created Project`; you can then
+unload it.
 
 Continue building inside the tracked area and select **Save Version** when you
 want to record a change. You can reopen projects from **Project Browser** in the

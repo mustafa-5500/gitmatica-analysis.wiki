@@ -9,9 +9,11 @@ unexpected behavior through the
 - Minecraft 26.2
 - Fabric Loader 0.19.3 or newer
 - MaLiLib 0.29.2
+- Gitmatica replaces Litematica 0.28.3; do not install both.
 
-Gitmatica is client-side, but its world-changing actions still need authority to
-change the world.
+Gitmatica automatically uses your existing Litematica configuration. It is
+client-side, but its world-changing actions still need authority to change the
+world.
 
 ## Singleplayer and multiplayer
 
