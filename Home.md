@@ -41,14 +41,14 @@ either method below, then follow the shared project steps.
 
 1. Paste the schematic into the world and keep its placement selected.
 2. Set **Area Selection Mode** to **Normal**.
-3. Open **Area Selection browser** and select **From Placement**. Leave the
+3. Open **Area Selection browser**, then select **From Placement** and select **OK**. Leave the
    newly created selection selected.
 
 ### Create the project from selection
 
 1. From the Litematica menu, open **Area Editor**.
 2. Select **Save Schematic**, then **Create Project**.
-3. Enter a project name and select **OK**, or press **Enter**.
+3. Enter a project name and select **OK**.
 
 The Project Manager opens when Gitmatica has captured the first version. When
 converting a `.litematic`, keep its original placement loaded and selected
