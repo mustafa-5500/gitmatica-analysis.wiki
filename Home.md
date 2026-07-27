@@ -55,6 +55,8 @@ converting a `.litematic`, keep its original placement loaded and selected
 until the manager lists the first version, `Created Project`; you can then
 unload it.
 
+<img width="1920" height="1043" alt="2026-07-27_14 08 03" src="https://github.com/user-attachments/assets/2ad9edc2-5378-4dac-8b64-879ba714c9f7" />
+
 Continue building inside the tracked area and select **Save Version** when you
 want to record a change. You can reopen projects from **Project Browser** in the
 Litematica main menu. After opening one, [focus its **G** placement in
