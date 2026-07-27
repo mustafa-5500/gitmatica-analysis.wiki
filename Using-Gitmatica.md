@@ -61,7 +61,7 @@ Save or discard current changes before switching or merging.
 
 > [!CAUTION]
 > On a server, **Discard Changes** is unreliable while a
-> build is active. Use **Clear Area** first, then **Discard Changes**.
+> build is active. Use **Clear Area** first, then **Discard Changes** if build is active.
 
 Discarding, clearing, and restoring are destructive. Keep world backups while
 testing the alpha.
