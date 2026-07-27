@@ -63,8 +63,8 @@ Save or discard current changes before switching or merging.
 > On a server, **Discard Changes** is unreliable while a
 > build is active. Use **Clear Area** first, then **Discard Changes** in such situations.
 
-Discarding, clearing, and restoring are destructive. Keep world backups while
-testing the alpha.
+Discarding, clearing, and restoring are destructive. It is recommended to keep world or schematic backups while
+testing the alpha release.
 
 ## Configure Gitmatica
 
