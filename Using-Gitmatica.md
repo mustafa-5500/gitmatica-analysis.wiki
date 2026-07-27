@@ -5,15 +5,9 @@ Litematica's main menu, then select a project to open its Project Manager.
 
 ## Create or open a project
 
-To create a project:
-
-1. Make a Litematica area selection around the build: use **Simple** mode for
-   one box or **Normal** for multiple sub-regions.
-2. Open Litematica's **Save Schematic** screen.
-3. Select **Create Project**, enter a name, and confirm.
-
-To convert an existing `.litematic`, follow the
-[From an existing `.litematic`](Home#from-an-existing-litematic) steps first.
+To create a project, [define the tracked area](Home#define-the-tracked-area)
+manually or from an existing `.litematic`, then
+[create the project](Home#create-the-project) from that active selection.
 
 Gitmatica captures the selection as the first version. Existing projects appear
 in **Project Browser** and are stored in `.minecraft/gitmatica-projects/`.

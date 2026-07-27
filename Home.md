@@ -18,27 +18,31 @@ ideas on branches, and return to an earlier state without using Git commands.
 
 ## Create your first project
 
-Gitmatica creates a project from your current Litematica area selection. There
-are currently two supported ways to do this.
+Gitmatica starts from an active Litematica area selection. Define it using
+either method below, then follow the shared project steps.
 
-### From an area selection
+### Define the tracked area
 
-1. In the Litematica menu, set **Area Selection Mode** to **Simple** for one
-   selection box, or **Normal** for multiple sub-regions.
-2. Use Litematica's selection tool to set both corners of every area you want
-   Gitmatica to track.
-3. Return to the Litematica menu and open **Area Editor**.
-4. Select **Save Schematic**, then **Create Project**.
-5. Enter a project name and select **OK**, or press **Enter**.
+**Manually**
 
-### From an existing `.litematic`
+1. Set **Area Selection Mode** to **Simple** for one box, or **Normal** for
+   multiple sub-regions.
+2. Use Litematica's selection tool to define every area you want tracked.
+3. If using Normal mode, ensure the finished selection is selected in
+   **Area Selection browser**.
+
+**From an existing `.litematic`**
 
 1. Paste the schematic into the world and keep its placement selected.
-2. In the Litematica menu, set **Area Selection Mode** to **Normal**.
-3. Open **Area Selection browser** and select **From Placement** to create a
-   matching area selection.
-4. Open **Area Editor**, then select **Save Schematic** → **Create Project**.
-5. Enter a project name and select **OK**, or press **Enter**.
+2. Set **Area Selection Mode** to **Normal**.
+3. Open **Area Selection browser** and select **From Placement**. Leave the
+   newly created selection selected.
+
+### Create the project
+
+1. From the Litematica menu, open **Area Editor**.
+2. Select **Save Schematic**, then **Create Project**.
+3. Enter a project name and select **OK**, or press **Enter**.
 
 The Project Manager opens when Gitmatica has captured the first version and the
 project is ready. When converting a `.litematic`, keep its original placement
