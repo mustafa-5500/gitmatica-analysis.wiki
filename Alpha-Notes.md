@@ -2,7 +2,7 @@
 
 Gitmatica `0.1.0-alpha` is intended for testing. Keep backups and report
 unexpected behavior through the
-[issue tracker](https://github.com/Arnavpmr/gitmatica/issues).
+[issue tracker](https://github.com/soullessjump/gitmatica/issues).
 
 ## Compatibility
 

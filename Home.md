@@ -15,7 +15,7 @@ branches, and return to an earlier state without using Git commands.
 3. Remove or disable Litematica. Gitmatica replaces it, so do not load both
    mods together.
 4. Download Gitmatica from the
-   [latest release](https://github.com/Arnavpmr/gitmatica/releases/latest) and
+   [latest release](https://github.com/soullessjump/gitmatica/releases/latest) and
    place the JAR in your instance's `mods` folder.
 
 Gitmatica automatically uses your existing Litematica configuration, so no
@@ -83,4 +83,4 @@ Litematica main menu.
 
 - [Using Gitmatica](Using-Gitmatica) — the main workflows
 - [Alpha Notes](Alpha-Notes) — compatibility, safety, and current limitations
-- [Report an issue](https://github.com/Arnavpmr/gitmatica/issues)
+- [Report an issue](https://github.com/soullessjump/gitmatica/issues)
