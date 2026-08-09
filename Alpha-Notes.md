@@ -42,8 +42,8 @@ active. Use **Clear Area** first, then **Discard Changes**.
 - Creating a project from Project Browser and cloning a project are not
   available. Create projects from Litematica's **Save Schematic** screen.
 - Remote push and pull controls are not enabled in the alpha interface.
-- **View Diffs**, **Revert Changes**, and **Project Settings** are placeholders
-  for later releases.
+- **View Diffs**, **Revert Changes**, and **Project Settings** are disabled in
+  the current alpha interface.
 - Compatibility is limited to the versions listed above.
 
 [Back to Home](Home) · [Using Gitmatica](Using-Gitmatica)
