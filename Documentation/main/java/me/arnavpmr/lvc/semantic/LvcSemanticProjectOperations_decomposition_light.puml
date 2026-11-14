@@ -1,0 +1,328 @@
+@startuml
+
+'
+' Light theme
+'
+
+'
+' Colors
+'
+!$color_bg = "#FFFFFF"
+!$color_fg = "#000000"
+!$color_arrow = "#6b7280"
+
+!$color_primary = "#333333"
+!$color_sydd_bg = "#f0f7ff"
+!$color_sydd_border = "#a9baccff"
+!$color_sydd_main_border = "#2b6cb0"
+
+!$color_srs_bg = "#fffbea"
+!$color_srs_border = "#b7791f"
+
+!$color_component_bg = "#e2e8f0"
+!$color_component_border = "#4a5568"
+!$color_external_component_bg = "#8eb2c0"
+!$color_external_component_border = "#355360"
+
+skinparam {
+  BackgroundColor $color_bg
+
+  DefaultFontName "Segoe UI"
+  DefaultFontColor $color_fg
+
+  ArrowColor $color_arrow
+  ArrowFontSize 10
+  ArrowFontStyle bold
+
+  RectangleBackgroundColor $color_bg
+  RectangleBorderColor $color_primary
+  RectangleBorderThickness 2
+
+  ComponentBackgroundColor $color_sydd_bg
+  ComponentBorderColor $color_sydd_main_border
+  ComponentBorderThickness 2
+
+  ComponentStereotypeFontColor $color_fg
+  Shadowing false
+}
+
+skinparam rectangle<<ZC>> {
+  BackgroundColor $color_bg
+  BorderColor $color_primary
+  BorderThickness 2
+}
+
+skinparam rectangle<<SyDD>> {
+  BackgroundColor $color_sydd_bg
+  BorderColor $color_sydd_border
+  BorderThickness 2
+  BorderStyle dashed
+}
+
+skinparam rectangle<<SyDDMain>> {
+  FontStyle plain
+  BackgroundColor $color_sydd_bg
+  BorderColor $color_sydd_main_border
+  BorderThickness 2
+  BorderStyle solid
+}
+
+skinparam rectangle<<SRS>> {
+  BackgroundColor $color_srs_bg
+  BorderColor $color_srs_border
+  BorderThickness 2
+  BorderStyle solid
+}
+
+skinparam rectangle<<SRSMain>> {
+  FontStyle plain
+  BackgroundColor $color_srs_bg
+  BorderColor $color_srs_border
+  BorderThickness 2
+  BorderStyle solid
+}
+
+skinparam component<<External>> {
+  BackgroundColor $color_external_component_bg
+  BorderColor $color_external_component_border
+  BorderThickness 2
+  BorderStyle dashed
+}
+
+
+skinparam rectangle<<FileLevel>> {
+  BackgroundColor #dbeafe
+  BorderColor #2b6cb0
+  BorderThickness 2
+}
+skinparam rectangle<<ClassLevel>> {
+  BackgroundColor #eff6ff
+  BorderColor #5b7fb6
+  BorderThickness 1
+}
+skinparam component<<FunctionLevel>> {
+  BackgroundColor #f8fbff
+  BorderColor #6b8bbd
+  BorderThickness 1
+}
+
+hide stereotype
+left to right direction
+title Function Call Decomposition: main/java/me/arnavpmr/lvc/semantic/LvcSemanticProjectOperations.java
+skinparam packageStyle rectangle
+
+rectangle "LvcSemanticProjectOperations.java" <<FileLevel>> as file_LvcSemanticProjectOperations {
+  rectangle "Top-Level Functions" <<ClassLevel>> as globals_LvcSemanticProjectOperations {
+    component "LvcSemanticProjectOperations.java::<b>ActiveSemanticProject()</b>" <<FunctionLevel>> as m_1
+    component "LvcSemanticProjectOperations.java::<b>LvcSemanticProjectOperations()</b>" <<FunctionLevel>> as m_2
+    component "LvcSemanticProjectOperations.java::<b>SemanticCommitSnapshot()</b>" <<FunctionLevel>> as m_3
+    component "LvcSemanticProjectOperations.java::<b>buildSemanticCommitSchematic()</b>" <<FunctionLevel>> as m_4
+    component "LvcSemanticProjectOperations.java::<b>clearSemanticArea()</b>" <<FunctionLevel>> as m_5
+    component "LvcSemanticProjectOperations.java::<b>createEmptyProject()</b>" <<FunctionLevel>> as m_6
+    component "LvcSemanticProjectOperations.java::<b>createProject()</b>" <<FunctionLevel>> as m_7
+    component "LvcSemanticProjectOperations.java::<b>exportCommitToLitematic()</b>" <<FunctionLevel>> as m_8
+    component "LvcSemanticProjectOperations.java::<b>gitCommit()</b>" <<FunctionLevel>> as m_9
+    component "LvcSemanticProjectOperations.java::<b>preflightSemanticActiveSite()</b>" <<FunctionLevel>> as m_10
+    component "LvcSemanticProjectOperations.java::<b>preflightSemanticCheckout()</b>" <<FunctionLevel>> as m_11
+    component "LvcSemanticProjectOperations.java::<b>preflightSemanticClearArea()</b>" <<FunctionLevel>> as m_12
+    component "LvcSemanticProjectOperations.java::<b>readActiveSemanticProject()</b>" <<FunctionLevel>> as m_13
+    component "LvcSemanticProjectOperations.java::<b>readSemanticCommitChunkObjects()</b>" <<FunctionLevel>> as m_14
+    component "LvcSemanticProjectOperations.java::<b>readSemanticCommitSnapshot()</b>" <<FunctionLevel>> as m_15
+    component "LvcSemanticProjectOperations.java::<b>readWorkingTreeChunk()</b>" <<FunctionLevel>> as m_16
+    component "LvcSemanticProjectOperations.java::<b>scanSemanticChanges()</b>" <<FunctionLevel>> as m_17
+    component "LvcSemanticProjectOperations.java::<b>syncPreflightMismatches()</b>" <<FunctionLevel>> as m_18
+    component "LvcSemanticProjectOperations.java::<b>updateSemanticAreas()</b>" <<FunctionLevel>> as m_19
+    component "LvcSemanticProjectOperations.java::<b>validateSemanticPlacementDimension()</b>" <<FunctionLevel>> as m_20
+    component "LvcSemanticProjectOperations.java::<b>validateSemanticSiteReady()</b>" <<FunctionLevel>> as m_21
+  }
+}
+
+cloud "LvcEmptyProjectResult()" as ext_21
+cloud "LvcExportResult()" as ext_34
+cloud "LvcMinecraftWorldReader()" as ext_39
+cloud "LvcProjectCreationResult()" as ext_31
+cloud "LvcSemanticCheckoutPreflight()" as ext_45
+cloud "LvcSemanticRestoreEngine()" as ext_7
+cloud "LvcSemanticWorldClearResult()" as ext_12
+cloud "LvcSitePlacement()" as ext_54
+cloud "LvcUpdateAreasResult()" as ext_67
+cloud "LvcUserActionException()" as ext_6
+cloud "Site()" as ext_18
+cloud "buildSchematic()" as ext_55
+cloud "capturesBlockEntities()" as ext_60
+cloud "changedChunks()" as ext_64
+cloud "clean()" as ext_42
+cloud "clear()" as ext_10
+cloud "commit()" as ext_29
+cloud "commitActiveSite()" as ext_37
+cloud "commitBaseName()" as ext_32
+cloud "compare()" as ext_41
+cloud "computeTrackedHashesFromFullObjects()" as ext_40
+cloud "countValidSelectionRegions()" as ext_22
+cloud "createMainSiteFromSelection()" as ext_25
+cloud "createReader()" as ext_59
+cloud "createRegionsFromSelection()" as ext_65
+cloud "createSitePlacement()" as ext_26
+cloud "debug()" as ext_27
+cloud "decode()" as ext_56
+cloud "defaultSiteId()" as ext_47
+cloud "dimensionId()" as ext_24
+cloud "exists()" as ext_17
+cloud "fromList()" as ext_8
+cloud "info()" as ext_63
+cloud "initEmptyProject()" as ext_20
+cloud "initProject()" as ext_28
+cloud "isSemanticProject()" as ext_1
+cloud "mismatchedBlockStatePositions()" as ext_61
+cloud "normalizeDisplayName()" as ext_14
+cloud "objectRepositoryPath()" as ext_49
+cloud "of()" as ext_19
+cloud "origin()" as ext_9
+cloud "path()" as ext_35
+cloud "placement()" as ext_4
+cloud "processNextStep()" as ext_11
+cloud "put()" as ext_51
+cloud "readActiveSite()" as ext_36
+cloud "readCommitFile()" as ext_50
+cloud "readCommitManifest()" as ext_53
+cloud "readManifest()" as ext_46
+cloud "readObject()" as ext_57
+cloud "repositoryDirectory()" as ext_16
+cloud "requireSitePlacement()" as ext_48
+cloud "resolve()" as ext_58
+cloud "resolveCommit()" as ext_52
+cloud "resolveSemanticCaptureWorld()" as ext_23
+cloud "resolveSemanticRestoreWorld()" as ext_2
+cloud "restoredBlocks()" as ext_13
+cloud "runOnSemanticCaptureWorld()" as ext_5
+cloud "sample()" as ext_44
+cloud "scanSite()" as ext_38
+cloud "schedule()" as ext_62
+cloud "seedTrackingOverlayOrigin()" as ext_30
+cloud "site()" as ext_3
+cloud "updateActiveSiteAreas()" as ext_66
+cloud "validateProjectName()" as ext_15
+cloud "withSamples()" as ext_43
+cloud "writeDeterministic()" as ext_33
+
+m_4 <--> m_15
+m_5 --> ext_1
+m_5 --> ext_2
+m_5 <--> m_13
+m_5 --> m_21
+m_5 --> ext_3
+m_5 --> m_20
+m_5 --> ext_4
+m_5 --> ext_5
+m_5 --> ext_6
+m_5 --> ext_7
+m_5 --> ext_8
+m_5 --> ext_9
+m_5 <--> m_16
+m_5 --> ext_10
+m_5 --> ext_11
+m_5 --> ext_12
+m_5 --> ext_13
+m_6 --> ext_14
+m_6 --> ext_15
+m_6 --> ext_16
+m_6 --> ext_17
+m_6 --> ext_18
+m_6 --> ext_19
+m_6 --> ext_20
+m_6 --> ext_21
+m_7 --> ext_14
+m_7 --> ext_22
+m_7 --> ext_16
+m_7 --> ext_17
+m_7 --> ext_23
+m_7 --> ext_24
+m_7 --> ext_25
+m_7 --> ext_26
+m_7 --> ext_27
+m_7 --> ext_9
+m_7 --> ext_28
+m_7 --> ext_29
+m_7 --> ext_30
+m_7 --> ext_31
+m_8 <--> m_15
+m_8 --> ext_32
+m_8 --> ext_33
+m_8 --> ext_34
+m_8 --> ext_35
+m_9 --> ext_23
+m_9 --> ext_36
+m_9 --> ext_37
+m_9 --> ext_29
+m_10 --> ext_1
+m_10 --> ext_2
+m_10 <--> m_13
+m_10 --> m_21
+m_10 --> ext_3
+m_10 --> m_20
+m_10 --> ext_4
+m_10 --> ext_5
+m_10 --> ext_38
+m_10 --> ext_39
+m_10 --> ext_40
+m_10 --> ext_41
+m_10 --> ext_42
+m_10 --> ext_43
+m_10 --> ext_44
+m_10 --> m_18
+m_10 --> ext_45
+m_11 <--> m_10
+m_12 <--> m_10
+m_13 --> ext_1
+m_13 --> ext_46
+m_13 --> ext_47
+m_13 --> ext_3
+m_13 --> ext_48
+m_13 --> m_1
+m_14 --> ext_49
+m_14 --> ext_50
+m_14 --> ext_51
+m_15 --> ext_52
+m_15 --> ext_53
+m_15 --> ext_47
+m_15 --> ext_3
+m_15 --> ext_54
+m_15 --> ext_19
+m_15 <--> m_14
+m_15 --> ext_55
+m_15 --> m_3
+m_16 --> ext_56
+m_16 --> ext_57
+m_17 --> ext_1
+m_17 --> ext_23
+m_17 --> ext_46
+m_17 --> ext_47
+m_17 --> ext_3
+m_17 --> ext_48
+m_17 --> ext_24
+m_17 --> ext_6
+m_17 --> ext_5
+m_17 --> ext_58
+m_17 --> ext_38
+m_17 --> ext_59
+m_17 --> ext_40
+m_17 --> ext_60
+m_17 --> ext_41
+m_18 --> ext_61
+m_18 --> ext_3
+m_18 --> ext_4
+m_18 --> ext_62
+m_18 --> ext_63
+m_18 --> ext_64
+m_19 --> ext_1
+m_19 --> ext_23
+m_19 --> ext_36
+m_19 --> ext_65
+m_19 --> ext_9
+m_19 --> ext_3
+m_19 --> ext_66
+m_19 --> ext_67
+m_19 --> ext_29
+m_20 --> ext_24
+m_20 --> ext_6
+@enduml

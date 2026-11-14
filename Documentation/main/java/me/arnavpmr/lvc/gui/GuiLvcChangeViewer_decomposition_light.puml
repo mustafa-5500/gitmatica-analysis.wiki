@@ -1,0 +1,401 @@
+@startuml
+
+'
+' Light theme
+'
+
+'
+' Colors
+'
+!$color_bg = "#FFFFFF"
+!$color_fg = "#000000"
+!$color_arrow = "#6b7280"
+
+!$color_primary = "#333333"
+!$color_sydd_bg = "#f0f7ff"
+!$color_sydd_border = "#a9baccff"
+!$color_sydd_main_border = "#2b6cb0"
+
+!$color_srs_bg = "#fffbea"
+!$color_srs_border = "#b7791f"
+
+!$color_component_bg = "#e2e8f0"
+!$color_component_border = "#4a5568"
+!$color_external_component_bg = "#8eb2c0"
+!$color_external_component_border = "#355360"
+
+skinparam {
+  BackgroundColor $color_bg
+
+  DefaultFontName "Segoe UI"
+  DefaultFontColor $color_fg
+
+  ArrowColor $color_arrow
+  ArrowFontSize 10
+  ArrowFontStyle bold
+
+  RectangleBackgroundColor $color_bg
+  RectangleBorderColor $color_primary
+  RectangleBorderThickness 2
+
+  ComponentBackgroundColor $color_sydd_bg
+  ComponentBorderColor $color_sydd_main_border
+  ComponentBorderThickness 2
+
+  ComponentStereotypeFontColor $color_fg
+  Shadowing false
+}
+
+skinparam rectangle<<ZC>> {
+  BackgroundColor $color_bg
+  BorderColor $color_primary
+  BorderThickness 2
+}
+
+skinparam rectangle<<SyDD>> {
+  BackgroundColor $color_sydd_bg
+  BorderColor $color_sydd_border
+  BorderThickness 2
+  BorderStyle dashed
+}
+
+skinparam rectangle<<SyDDMain>> {
+  FontStyle plain
+  BackgroundColor $color_sydd_bg
+  BorderColor $color_sydd_main_border
+  BorderThickness 2
+  BorderStyle solid
+}
+
+skinparam rectangle<<SRS>> {
+  BackgroundColor $color_srs_bg
+  BorderColor $color_srs_border
+  BorderThickness 2
+  BorderStyle solid
+}
+
+skinparam rectangle<<SRSMain>> {
+  FontStyle plain
+  BackgroundColor $color_srs_bg
+  BorderColor $color_srs_border
+  BorderThickness 2
+  BorderStyle solid
+}
+
+skinparam component<<External>> {
+  BackgroundColor $color_external_component_bg
+  BorderColor $color_external_component_border
+  BorderThickness 2
+  BorderStyle dashed
+}
+
+
+skinparam rectangle<<FileLevel>> {
+  BackgroundColor #dbeafe
+  BorderColor #2b6cb0
+  BorderThickness 2
+}
+skinparam rectangle<<ClassLevel>> {
+  BackgroundColor #eff6ff
+  BorderColor #5b7fb6
+  BorderThickness 1
+}
+skinparam component<<FunctionLevel>> {
+  BackgroundColor #f8fbff
+  BorderColor #6b8bbd
+  BorderThickness 1
+}
+
+hide stereotype
+left to right direction
+title Function Call Decomposition: main/java/me/arnavpmr/lvc/gui/GuiLvcChangeViewer.java
+skinparam packageStyle rectangle
+
+rectangle "GuiLvcChangeViewer.java" <<FileLevel>> as file_GuiLvcChangeViewer {
+  rectangle "Top-Level Functions" <<ClassLevel>> as globals_GuiLvcChangeViewer {
+    component "GuiLvcChangeViewer.java::<b>ChangeCounts()</b>" <<FunctionLevel>> as m_1
+    component "GuiLvcChangeViewer.java::<b>GroupKindKey()</b>" <<FunctionLevel>> as m_2
+    component "GuiLvcChangeViewer.java::<b>GuiLvcChangeViewer()</b>" <<FunctionLevel>> as m_3
+    component "GuiLvcChangeViewer.java::<b>SelectedPosition()</b>" <<FunctionLevel>> as m_4
+    component "GuiLvcChangeViewer.java::<b>abortOverlaySwitch()</b>" <<FunctionLevel>> as m_5
+    component "GuiLvcChangeViewer.java::<b>actionPerformedWithButton()</b>" <<FunctionLevel>> as m_6
+    component "GuiLvcChangeViewer.java::<b>addNavigationButtons()</b>" <<FunctionLevel>> as m_7
+    component "GuiLvcChangeViewer.java::<b>addStatusLabels()</b>" <<FunctionLevel>> as m_8
+    component "GuiLvcChangeViewer.java::<b>allChangeEntries()</b>" <<FunctionLevel>> as m_9
+    component "GuiLvcChangeViewer.java::<b>changeCounts()</b>" <<FunctionLevel>> as m_10
+    component "GuiLvcChangeViewer.java::<b>clearRefreshMarkerAfterOverlaySwitch()</b>" <<FunctionLevel>> as m_11
+    component "GuiLvcChangeViewer.java::<b>count()</b>" <<FunctionLevel>> as m_12
+    component "GuiLvcChangeViewer.java::<b>createButton()</b>" <<FunctionLevel>> as m_13
+    component "GuiLvcChangeViewer.java::<b>createListWidget()</b>" <<FunctionLevel>> as m_14
+    component "GuiLvcChangeViewer.java::<b>entriesSelectedBy()</b>" <<FunctionLevel>> as m_15
+    component "GuiLvcChangeViewer.java::<b>failOverlaySwitch()</b>" <<FunctionLevel>> as m_16
+    component "GuiLvcChangeViewer.java::<b>finishOverlaySwitch()</b>" <<FunctionLevel>> as m_17
+    component "GuiLvcChangeViewer.java::<b>getBrowserHeight()</b>" <<FunctionLevel>> as m_18
+    component "GuiLvcChangeViewer.java::<b>getBrowserWidth()</b>" <<FunctionLevel>> as m_19
+    component "GuiLvcChangeViewer.java::<b>getPlacement()</b>" <<FunctionLevel>> as m_20
+    component "GuiLvcChangeViewer.java::<b>getSelectionListener()</b>" <<FunctionLevel>> as m_21
+    component "GuiLvcChangeViewer.java::<b>groupFor()</b>" <<FunctionLevel>> as m_22
+    component "GuiLvcChangeViewer.java::<b>hideMismatch()</b>" <<FunctionLevel>> as m_23
+    component "GuiLvcChangeViewer.java::<b>includes()</b>" <<FunctionLevel>> as m_24
+    component "GuiLvcChangeViewer.java::<b>initGui()</b>" <<FunctionLevel>> as m_25
+    component "GuiLvcChangeViewer.java::<b>isGroupExpanded()</b>" <<FunctionLevel>> as m_26
+    component "GuiLvcChangeViewer.java::<b>isGroupVisible()</b>" <<FunctionLevel>> as m_27
+    component "GuiLvcChangeViewer.java::<b>isKindExpanded()</b>" <<FunctionLevel>> as m_28
+    component "GuiLvcChangeViewer.java::<b>isKindVisible()</b>" <<FunctionLevel>> as m_29
+    component "GuiLvcChangeViewer.java::<b>lockedInventoryPreview()</b>" <<FunctionLevel>> as m_30
+    component "GuiLvcChangeViewer.java::<b>normalizeSelectionHierarchy()</b>" <<FunctionLevel>> as m_31
+    component "GuiLvcChangeViewer.java::<b>onSelectionChange()</b>" <<FunctionLevel>> as m_32
+    component "GuiLvcChangeViewer.java::<b>onTaskCompleted()</b>" <<FunctionLevel>> as m_33
+    component "GuiLvcChangeViewer.java::<b>pruneInventoryPreviewSelections()</b>" <<FunctionLevel>> as m_34
+    component "GuiLvcChangeViewer.java::<b>refreshSpatialGroups()</b>" <<FunctionLevel>> as m_35
+    component "GuiLvcChangeViewer.java::<b>reinitializeIfOpen()</b>" <<FunctionLevel>> as m_36
+    component "GuiLvcChangeViewer.java::<b>removeSelectedGroupAncestor()</b>" <<FunctionLevel>> as m_37
+    component "GuiLvcChangeViewer.java::<b>removeSelectedKindAncestor()</b>" <<FunctionLevel>> as m_38
+    component "GuiLvcChangeViewer.java::<b>restoreExpansionState()</b>" <<FunctionLevel>> as m_39
+    component "GuiLvcChangeViewer.java::<b>restoreSelections()</b>" <<FunctionLevel>> as m_40
+    component "GuiLvcChangeViewer.java::<b>saveExpansionState()</b>" <<FunctionLevel>> as m_41
+    component "GuiLvcChangeViewer.java::<b>saveSelections()</b>" <<FunctionLevel>> as m_42
+    component "GuiLvcChangeViewer.java::<b>selectionStillExists()</b>" <<FunctionLevel>> as m_43
+    component "GuiLvcChangeViewer.java::<b>setFilter()</b>" <<FunctionLevel>> as m_44
+    component "GuiLvcChangeViewer.java::<b>spatialGroups()</b>" <<FunctionLevel>> as m_45
+    component "GuiLvcChangeViewer.java::<b>switchOverlayRevision()</b>" <<FunctionLevel>> as m_46
+    component "GuiLvcChangeViewer.java::<b>syncRenderThroughMismatchFilter()</b>" <<FunctionLevel>> as m_47
+    component "GuiLvcChangeViewer.java::<b>syncSelectedMismatchPositions()</b>" <<FunctionLevel>> as m_48
+    component "GuiLvcChangeViewer.java::<b>toggleExpanded()</b>" <<FunctionLevel>> as m_49
+    component "GuiLvcChangeViewer.java::<b>updateGroupDescendantSelections()</b>" <<FunctionLevel>> as m_50
+    component "GuiLvcChangeViewer.java::<b>updateInventoryPreviewSelection()</b>" <<FunctionLevel>> as m_51
+    component "GuiLvcChangeViewer.java::<b>updateKindDescendantSelections()</b>" <<FunctionLevel>> as m_52
+    component "GuiLvcChangeViewer.java::<b>updateSelection()</b>" <<FunctionLevel>> as m_53
+    component "GuiLvcChangeViewer.java::<b>updateTitle()</b>" <<FunctionLevel>> as m_54
+    component "GuiLvcChangeViewer.java::<b>verifier()</b>" <<FunctionLevel>> as m_55
+  }
+}
+
+cloud "LvcSemanticOverlayTask()" as ext_48
+cloud "WidgetListLvcChangeViewerEntries()" as ext_24
+cloud "activeOperationName()" as ext_47
+cloud "addButton()" as ext_12
+cloud "allEntries()" as ext_17
+cloud "build()" as ext_38
+cloud "changedBlocks()" as ext_15
+cloud "clear()" as ext_33
+cloud "clearInventoryPreviewSelections()" as ext_31
+cloud "clearRenderThroughMismatchFilter()" as ext_51
+cloud "contains()" as ext_36
+cloud "data()" as ext_26
+cloud "debug()" as ext_7
+cloud "delete()" as ext_18
+cloud "entries()" as ext_29
+cloud "expansion()" as ext_40
+cloud "extension()" as ext_5
+cloud "filter()" as ext_3
+cloud "getDisplayName()" as ext_21
+cloud "getInstance()" as ext_11
+cloud "getValue()" as ext_42
+cloud "hasIgnoredMismatches()" as ext_22
+cloud "inventoryPreview()" as ext_35
+cloud "inventoryPreviewSelections()" as ext_4
+cloud "isActive()" as ext_14
+cloud "isEnabled()" as ext_23
+cloud "kind()" as ext_27
+cloud "kindTextColor()" as ext_16
+cloud "mismatch()" as ext_53
+cloud "mismatchCount()" as ext_20
+cloud "of()" as ext_28
+cloud "openProjectManager()" as ext_13
+cloud "placement()" as ext_32
+cloud "positions()" as ext_52
+cloud "put()" as ext_41
+cloud "release()" as ext_50
+cloud "remove()" as ext_56
+cloud "reset()" as ext_9
+cloud "resetHiddenMismatches()" as ext_10
+cloud "saveExpansion()" as ext_44
+cloud "saveFilter()" as ext_34
+cloud "saveInventoryPreviewSelections()" as ext_37
+cloud "scheduleForWorld()" as ext_49
+cloud "selections()" as ext_43
+cloud "semanticTrackingRepositoryDirectory()" as ext_1
+cloud "setChangeInfoHud()" as ext_6
+cloud "setMaxNameLengths()" as ext_39
+cloud "setMismatchPositionsSelected()" as ext_55
+cloud "setRenderThroughMismatchFilter()" as ext_54
+cloud "show()" as ext_45
+cloud "showTaskError()" as ext_30
+cloud "startIfGitmatica()" as ext_8
+cloud "trackingOverlayRevision()" as ext_2
+cloud "tryAcquireBackground()" as ext_46
+cloud "type()" as ext_25
+cloud "warn()" as ext_19
+
+m_3 --> ext_1
+m_3 --> ext_2
+m_3 --> ext_3
+m_3 --> ext_4
+m_3 --> m_54
+m_3 --> ext_5
+m_3 --> ext_6
+m_3 --> m_39
+m_5 --> ext_7
+m_5 --> m_36
+m_6 --> ext_8
+m_6 --> ext_9
+m_6 --> ext_5
+m_6 --> ext_10
+m_6 --> ext_11
+m_6 --> m_44
+m_6 --> m_46
+m_6 --> m_25
+m_7 --> ext_12
+m_7 --> ext_13
+m_8 --> ext_14
+m_8 <--> m_10
+m_8 --> ext_15
+m_8 --> ext_16
+m_9 --> ext_17
+m_10 --> m_1
+m_10 <--> m_12
+m_11 --> ext_18
+m_11 --> ext_19
+m_12 --> ext_20
+m_13 --> ext_14
+m_13 --> ext_21
+m_13 --> ext_5
+m_13 --> ext_22
+m_13 --> ext_11
+m_13 --> ext_23
+m_13 --> ext_12
+m_14 --> ext_24
+m_14 <--> m_19
+m_14 <--> m_18
+m_15 --> ext_25
+m_15 --> ext_26
+m_15 --> ext_27
+m_15 <--> m_29
+m_15 --> ext_28
+m_15 <--> m_22
+m_15 --> ext_29
+m_15 --> ext_17
+m_16 --> ext_30
+m_16 --> m_36
+m_17 --> ext_31
+m_17 --> ext_32
+m_17 <--> m_55
+m_17 --> ext_33
+m_17 --> ext_28
+m_17 --> ext_34
+m_17 --> m_41
+m_17 --> ext_5
+m_17 --> ext_6
+m_17 --> m_54
+m_17 --> m_11
+m_17 --> m_36
+m_22 --> ext_3
+m_23 --> ext_5
+m_23 --> m_23
+m_23 --> m_25
+m_25 --> m_35
+m_25 --> m_47
+m_25 --> m_25
+m_25 --> m_40
+m_25 <--> m_13
+m_25 --> m_8
+m_25 --> m_7
+m_27 <--> m_29
+m_27 --> ext_29
+m_28 --> m_2
+m_29 <--> m_24
+m_30 --> ext_35
+m_31 --> ext_36
+m_31 --> ext_25
+m_31 --> m_50
+m_31 --> m_37
+m_31 --> m_52
+m_31 --> m_38
+m_32 --> ext_25
+m_32 --> m_31
+m_32 --> m_51
+m_32 --> m_42
+m_32 --> m_48
+m_33 --> m_25
+m_33 --> ext_7
+m_33 <--> m_9
+m_34 --> ext_36
+m_34 <--> m_43
+m_34 --> ext_35
+m_34 --> ext_37
+m_35 --> ext_38
+m_35 --> m_2
+m_35 --> ext_20
+m_35 --> ext_39
+m_35 <--> m_9
+m_36 --> m_25
+m_37 --> ext_25
+m_38 --> ext_25
+m_38 --> ext_27
+m_39 --> ext_40
+m_39 --> ext_41
+m_39 --> ext_42
+m_40 --> ext_43
+m_40 <--> m_43
+m_40 --> ext_33
+m_40 --> m_34
+m_40 --> m_42
+m_40 --> m_48
+m_41 --> ext_44
+m_42 --> m_42
+m_43 <--> m_22
+m_43 --> ext_25
+m_43 --> ext_27
+m_43 --> ext_29
+m_43 --> ext_26
+m_43 --> ext_36
+m_44 --> ext_34
+m_44 --> m_48
+m_44 --> m_47
+m_46 --> ext_11
+m_46 --> ext_45
+m_46 --> ext_46
+m_46 --> ext_47
+m_46 --> ext_48
+m_46 --> ext_28
+m_46 --> m_17
+m_46 --> ext_49
+m_46 --> ext_50
+m_46 --> m_16
+m_47 --> ext_5
+m_47 --> ext_51
+m_47 --> ext_17
+m_47 --> ext_52
+m_47 --> ext_53
+m_47 --> m_4
+m_47 --> ext_54
+m_48 <--> m_15
+m_48 --> ext_52
+m_48 --> ext_53
+m_48 --> m_4
+m_48 --> ext_5
+m_48 --> ext_55
+m_49 --> ext_25
+m_49 --> ext_41
+m_49 <--> m_26
+m_49 --> m_41
+m_49 --> ext_27
+m_49 --> m_2
+m_49 <--> m_28
+m_50 <--> m_22
+m_50 --> ext_29
+m_50 --> ext_27
+m_50 --> m_53
+m_50 --> ext_26
+m_51 --> ext_35
+m_51 --> ext_56
+m_51 --> ext_36
+m_51 --> m_34
+m_52 <--> m_22
+m_52 --> ext_27
+m_52 --> ext_29
+m_52 --> m_53
+m_52 --> ext_26
+m_53 --> ext_56
+@enduml

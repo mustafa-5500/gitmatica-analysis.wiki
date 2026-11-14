@@ -1,0 +1,297 @@
+@startuml
+
+'
+' Light theme
+'
+
+'
+' Colors
+'
+!$color_bg = "#FFFFFF"
+!$color_fg = "#000000"
+!$color_arrow = "#6b7280"
+
+!$color_primary = "#333333"
+!$color_sydd_bg = "#f0f7ff"
+!$color_sydd_border = "#a9baccff"
+!$color_sydd_main_border = "#2b6cb0"
+
+!$color_srs_bg = "#fffbea"
+!$color_srs_border = "#b7791f"
+
+!$color_component_bg = "#e2e8f0"
+!$color_component_border = "#4a5568"
+!$color_external_component_bg = "#8eb2c0"
+!$color_external_component_border = "#355360"
+
+skinparam {
+  BackgroundColor $color_bg
+
+  DefaultFontName "Segoe UI"
+  DefaultFontColor $color_fg
+
+  ArrowColor $color_arrow
+  ArrowFontSize 10
+  ArrowFontStyle bold
+
+  RectangleBackgroundColor $color_bg
+  RectangleBorderColor $color_primary
+  RectangleBorderThickness 2
+
+  ComponentBackgroundColor $color_sydd_bg
+  ComponentBorderColor $color_sydd_main_border
+  ComponentBorderThickness 2
+
+  ComponentStereotypeFontColor $color_fg
+  Shadowing false
+}
+
+skinparam rectangle<<ZC>> {
+  BackgroundColor $color_bg
+  BorderColor $color_primary
+  BorderThickness 2
+}
+
+skinparam rectangle<<SyDD>> {
+  BackgroundColor $color_sydd_bg
+  BorderColor $color_sydd_border
+  BorderThickness 2
+  BorderStyle dashed
+}
+
+skinparam rectangle<<SyDDMain>> {
+  FontStyle plain
+  BackgroundColor $color_sydd_bg
+  BorderColor $color_sydd_main_border
+  BorderThickness 2
+  BorderStyle solid
+}
+
+skinparam rectangle<<SRS>> {
+  BackgroundColor $color_srs_bg
+  BorderColor $color_srs_border
+  BorderThickness 2
+  BorderStyle solid
+}
+
+skinparam rectangle<<SRSMain>> {
+  FontStyle plain
+  BackgroundColor $color_srs_bg
+  BorderColor $color_srs_border
+  BorderThickness 2
+  BorderStyle solid
+}
+
+skinparam component<<External>> {
+  BackgroundColor $color_external_component_bg
+  BorderColor $color_external_component_border
+  BorderThickness 2
+  BorderStyle dashed
+}
+
+
+skinparam rectangle<<FileLevel>> {
+  BackgroundColor #dbeafe
+  BorderColor #2b6cb0
+  BorderThickness 2
+}
+skinparam rectangle<<ClassLevel>> {
+  BackgroundColor #eff6ff
+  BorderColor #5b7fb6
+  BorderThickness 1
+}
+skinparam component<<FunctionLevel>> {
+  BackgroundColor #f8fbff
+  BorderColor #6b8bbd
+  BorderThickness 1
+}
+
+hide stereotype
+left to right direction
+title Function Call Decomposition: main/java/me/arnavpmr/lvc/gui/widgets/WidgetLvcSearchableListDropdown.java
+skinparam packageStyle rectangle
+
+rectangle "WidgetLvcSearchableListDropdown.java" <<FileLevel>> as file_WidgetLvcSearchableListDropdown {
+  rectangle "Top-Level Functions" <<ClassLevel>> as globals_WidgetLvcSearchableListDropdown {
+    component "WidgetLvcSearchableListDropdown.java::<b>WidgetLvcSearchableListDropdown()</b>" <<FunctionLevel>> as m_1
+    component "WidgetLvcSearchableListDropdown.java::<b>clampScrollOffset()</b>" <<FunctionLevel>> as m_2
+    component "WidgetLvcSearchableListDropdown.java::<b>close()</b>" <<FunctionLevel>> as m_3
+    component "WidgetLvcSearchableListDropdown.java::<b>closedLabel()</b>" <<FunctionLevel>> as m_4
+    component "WidgetLvcSearchableListDropdown.java::<b>closedTooltipLines()</b>" <<FunctionLevel>> as m_5
+    component "WidgetLvcSearchableListDropdown.java::<b>getArrowX()</b>" <<FunctionLevel>> as m_6
+    component "WidgetLvcSearchableListDropdown.java::<b>getClosedTextX()</b>" <<FunctionLevel>> as m_7
+    component "WidgetLvcSearchableListDropdown.java::<b>getItemIndexAt()</b>" <<FunctionLevel>> as m_8
+    component "WidgetLvcSearchableListDropdown.java::<b>getListY()</b>" <<FunctionLevel>> as m_9
+    component "WidgetLvcSearchableListDropdown.java::<b>getMaxScroll()</b>" <<FunctionLevel>> as m_10
+    component "WidgetLvcSearchableListDropdown.java::<b>getOpenHeight()</b>" <<FunctionLevel>> as m_11
+    component "WidgetLvcSearchableListDropdown.java::<b>getRowTextRightX()</b>" <<FunctionLevel>> as m_12
+    component "WidgetLvcSearchableListDropdown.java::<b>getRowTextX()</b>" <<FunctionLevel>> as m_13
+    component "WidgetLvcSearchableListDropdown.java::<b>getScrollbarThumbHeight()</b>" <<FunctionLevel>> as m_14
+    component "WidgetLvcSearchableListDropdown.java::<b>getScrollbarTrackHeight()</b>" <<FunctionLevel>> as m_15
+    component "WidgetLvcSearchableListDropdown.java::<b>getScrollbarTrackX()</b>" <<FunctionLevel>> as m_16
+    component "WidgetLvcSearchableListDropdown.java::<b>getScrollbarTrackY()</b>" <<FunctionLevel>> as m_17
+    component "WidgetLvcSearchableListDropdown.java::<b>getSearchTextWidth()</b>" <<FunctionLevel>> as m_18
+    component "WidgetLvcSearchableListDropdown.java::<b>getSearchTextX()</b>" <<FunctionLevel>> as m_19
+    component "WidgetLvcSearchableListDropdown.java::<b>getSearchTextY()</b>" <<FunctionLevel>> as m_20
+    component "WidgetLvcSearchableListDropdown.java::<b>getVisibleRowCount()</b>" <<FunctionLevel>> as m_21
+    component "WidgetLvcSearchableListDropdown.java::<b>getVisibleRowLimit()</b>" <<FunctionLevel>> as m_22
+    component "WidgetLvcSearchableListDropdown.java::<b>iconSize()</b>" <<FunctionLevel>> as m_23
+    component "WidgetLvcSearchableListDropdown.java::<b>isDraggingScrollbar()</b>" <<FunctionLevel>> as m_24
+    component "WidgetLvcSearchableListDropdown.java::<b>isMouseOver()</b>" <<FunctionLevel>> as m_25
+    component "WidgetLvcSearchableListDropdown.java::<b>isMouseOverButton()</b>" <<FunctionLevel>> as m_26
+    component "WidgetLvcSearchableListDropdown.java::<b>isMouseOverRow()</b>" <<FunctionLevel>> as m_27
+    component "WidgetLvcSearchableListDropdown.java::<b>isMouseOverScrollbar()</b>" <<FunctionLevel>> as m_28
+    component "WidgetLvcSearchableListDropdown.java::<b>isMouseOverSearch()</b>" <<FunctionLevel>> as m_29
+    component "WidgetLvcSearchableListDropdown.java::<b>isOpen()</b>" <<FunctionLevel>> as m_30
+    component "WidgetLvcSearchableListDropdown.java::<b>isValidItem()</b>" <<FunctionLevel>> as m_31
+    component "WidgetLvcSearchableListDropdown.java::<b>itemMatchesFilter()</b>" <<FunctionLevel>> as m_32
+    component "WidgetLvcSearchableListDropdown.java::<b>onCharTypedImpl()</b>" <<FunctionLevel>> as m_33
+    component "WidgetLvcSearchableListDropdown.java::<b>onKeyTypedImpl()</b>" <<FunctionLevel>> as m_34
+    component "WidgetLvcSearchableListDropdown.java::<b>onMouseClickedImpl()</b>" <<FunctionLevel>> as m_35
+    component "WidgetLvcSearchableListDropdown.java::<b>onMouseDragged()</b>" <<FunctionLevel>> as m_36
+    component "WidgetLvcSearchableListDropdown.java::<b>onMouseReleasedImpl()</b>" <<FunctionLevel>> as m_37
+    component "WidgetLvcSearchableListDropdown.java::<b>onMouseScrolledImpl()</b>" <<FunctionLevel>> as m_38
+    component "WidgetLvcSearchableListDropdown.java::<b>postRenderHovered()</b>" <<FunctionLevel>> as m_39
+    component "WidgetLvcSearchableListDropdown.java::<b>render()</b>" <<FunctionLevel>> as m_40
+    component "WidgetLvcSearchableListDropdown.java::<b>renderClosedValue()</b>" <<FunctionLevel>> as m_41
+    component "WidgetLvcSearchableListDropdown.java::<b>renderHoveredItemTooltip()</b>" <<FunctionLevel>> as m_42
+    component "WidgetLvcSearchableListDropdown.java::<b>renderOpenPanel()</b>" <<FunctionLevel>> as m_43
+    component "WidgetLvcSearchableListDropdown.java::<b>renderPopup()</b>" <<FunctionLevel>> as m_44
+    component "WidgetLvcSearchableListDropdown.java::<b>renderRows()</b>" <<FunctionLevel>> as m_45
+    component "WidgetLvcSearchableListDropdown.java::<b>renderScrollbar()</b>" <<FunctionLevel>> as m_46
+    component "WidgetLvcSearchableListDropdown.java::<b>scrollToMouseY()</b>" <<FunctionLevel>> as m_47
+    component "WidgetLvcSearchableListDropdown.java::<b>selectedItem()</b>" <<FunctionLevel>> as m_48
+    component "WidgetLvcSearchableListDropdown.java::<b>setItems()</b>" <<FunctionLevel>> as m_49
+    component "WidgetLvcSearchableListDropdown.java::<b>setOpen()</b>" <<FunctionLevel>> as m_50
+    component "WidgetLvcSearchableListDropdown.java::<b>setPosition()</b>" <<FunctionLevel>> as m_51
+    component "WidgetLvcSearchableListDropdown.java::<b>setSelectedItem()</b>" <<FunctionLevel>> as m_52
+    component "WidgetLvcSearchableListDropdown.java::<b>updateFilteredItems()</b>" <<FunctionLevel>> as m_53
+  }
+}
+
+cloud "accept()" as ext_7
+cloud "clamp()" as ext_15
+cloud "clear()" as ext_16
+cloud "contains()" as ext_5
+cloud "ellipsizeToWidth()" as ext_10
+cloud "emptyListText()" as ext_13
+cloud "getHeight()" as ext_9
+cloud "getWidth()" as ext_4
+cloud "itemLabel()" as ext_2
+cloud "key()" as ext_6
+cloud "noSelectionText()" as ext_1
+cloud "of()" as ext_3
+cloud "renderAt()" as ext_8
+cloud "renderClosedIcon()" as ext_11
+cloud "renderRowIcon()" as ext_14
+cloud "wrapTextToWidth()" as ext_12
+
+m_1 <--> m_19
+m_1 <--> m_20
+m_1 <--> m_18
+m_1 --> m_49
+m_1 --> m_52
+m_2 <--> m_10
+m_3 --> m_50
+m_4 --> ext_1
+m_4 --> ext_2
+m_5 --> ext_3
+m_6 --> ext_4
+m_7 <--> m_23
+m_8 <--> m_9
+m_8 <--> m_21
+m_10 <--> m_22
+m_11 <--> m_21
+m_12 <--> m_10
+m_12 <--> m_16
+m_13 <--> m_23
+m_14 <--> m_21
+m_15 <--> m_21
+m_17 <--> m_9
+m_18 <--> m_6
+m_18 <--> m_19
+m_19 <--> m_7
+m_21 <--> m_22
+m_22 <--> m_9
+m_25 <--> m_11
+m_27 <--> m_10
+m_27 <--> m_16
+m_28 <--> m_10
+m_28 <--> m_16
+m_28 <--> m_17
+m_28 <--> m_15
+m_29 <--> m_19
+m_29 <--> m_18
+m_32 --> ext_2
+m_32 --> ext_5
+m_33 --> m_53
+m_34 --> ext_6
+m_34 --> m_50
+m_34 --> m_53
+m_35 <--> m_29
+m_35 <--> m_26
+m_35 --> m_50
+m_35 <--> m_28
+m_35 --> m_47
+m_35 <--> m_8
+m_35 --> ext_7
+m_36 --> m_47
+m_36 <--> m_36
+m_38 --> m_2
+m_39 <--> m_5
+m_39 <--> m_26
+m_40 --> m_40
+m_40 --> m_41
+m_41 <--> m_4
+m_41 <--> m_7
+m_41 <--> m_6
+m_41 --> ext_8
+m_41 --> ext_9
+m_41 --> ext_10
+m_41 --> ext_11
+m_41 <--> m_23
+m_42 <--> m_8
+m_42 <--> m_9
+m_42 <--> m_27
+m_42 --> ext_2
+m_42 <--> m_13
+m_42 <--> m_12
+m_42 --> ext_12
+m_43 <--> m_11
+m_43 --> m_45
+m_43 --> m_46
+m_43 --> m_42
+m_44 --> m_43
+m_45 <--> m_9
+m_45 <--> m_21
+m_45 <--> m_13
+m_45 --> ext_13
+m_45 <--> m_27
+m_45 <--> m_12
+m_45 --> ext_14
+m_45 <--> m_23
+m_45 --> ext_10
+m_45 --> ext_2
+m_46 <--> m_10
+m_46 <--> m_16
+m_46 <--> m_17
+m_46 <--> m_15
+m_46 <--> m_14
+m_47 <--> m_10
+m_47 <--> m_17
+m_47 <--> m_15
+m_47 <--> m_14
+m_47 --> ext_15
+m_47 --> m_2
+m_49 --> ext_16
+m_49 <--> m_31
+m_49 --> ext_5
+m_49 --> m_53
+m_50 --> m_53
+m_51 --> m_51
+m_51 <--> m_19
+m_51 <--> m_20
+m_53 --> ext_16
+m_53 <--> m_32
+m_53 --> m_2
+@enduml

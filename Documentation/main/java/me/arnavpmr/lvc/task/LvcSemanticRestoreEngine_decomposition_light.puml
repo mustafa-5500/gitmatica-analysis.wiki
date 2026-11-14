@@ -1,0 +1,250 @@
+@startuml
+
+'
+' Light theme
+'
+
+'
+' Colors
+'
+!$color_bg = "#FFFFFF"
+!$color_fg = "#000000"
+!$color_arrow = "#6b7280"
+
+!$color_primary = "#333333"
+!$color_sydd_bg = "#f0f7ff"
+!$color_sydd_border = "#a9baccff"
+!$color_sydd_main_border = "#2b6cb0"
+
+!$color_srs_bg = "#fffbea"
+!$color_srs_border = "#b7791f"
+
+!$color_component_bg = "#e2e8f0"
+!$color_component_border = "#4a5568"
+!$color_external_component_bg = "#8eb2c0"
+!$color_external_component_border = "#355360"
+
+skinparam {
+  BackgroundColor $color_bg
+
+  DefaultFontName "Segoe UI"
+  DefaultFontColor $color_fg
+
+  ArrowColor $color_arrow
+  ArrowFontSize 10
+  ArrowFontStyle bold
+
+  RectangleBackgroundColor $color_bg
+  RectangleBorderColor $color_primary
+  RectangleBorderThickness 2
+
+  ComponentBackgroundColor $color_sydd_bg
+  ComponentBorderColor $color_sydd_main_border
+  ComponentBorderThickness 2
+
+  ComponentStereotypeFontColor $color_fg
+  Shadowing false
+}
+
+skinparam rectangle<<ZC>> {
+  BackgroundColor $color_bg
+  BorderColor $color_primary
+  BorderThickness 2
+}
+
+skinparam rectangle<<SyDD>> {
+  BackgroundColor $color_sydd_bg
+  BorderColor $color_sydd_border
+  BorderThickness 2
+  BorderStyle dashed
+}
+
+skinparam rectangle<<SyDDMain>> {
+  FontStyle plain
+  BackgroundColor $color_sydd_bg
+  BorderColor $color_sydd_main_border
+  BorderThickness 2
+  BorderStyle solid
+}
+
+skinparam rectangle<<SRS>> {
+  BackgroundColor $color_srs_bg
+  BorderColor $color_srs_border
+  BorderThickness 2
+  BorderStyle solid
+}
+
+skinparam rectangle<<SRSMain>> {
+  FontStyle plain
+  BackgroundColor $color_srs_bg
+  BorderColor $color_srs_border
+  BorderThickness 2
+  BorderStyle solid
+}
+
+skinparam component<<External>> {
+  BackgroundColor $color_external_component_bg
+  BorderColor $color_external_component_border
+  BorderThickness 2
+  BorderStyle dashed
+}
+
+
+skinparam rectangle<<FileLevel>> {
+  BackgroundColor #dbeafe
+  BorderColor #2b6cb0
+  BorderThickness 2
+}
+skinparam rectangle<<ClassLevel>> {
+  BackgroundColor #eff6ff
+  BorderColor #5b7fb6
+  BorderThickness 1
+}
+skinparam component<<FunctionLevel>> {
+  BackgroundColor #f8fbff
+  BorderColor #6b8bbd
+  BorderThickness 1
+}
+
+hide stereotype
+left to right direction
+title Function Call Decomposition: main/java/me/arnavpmr/lvc/task/LvcSemanticRestoreEngine.java
+skinparam packageStyle rectangle
+
+rectangle "LvcSemanticRestoreEngine.java" <<FileLevel>> as file_LvcSemanticRestoreEngine {
+  rectangle "Top-Level Functions" <<ClassLevel>> as globals_LvcSemanticRestoreEngine {
+    component "LvcSemanticRestoreEngine.java::<b>LvcSemanticRestoreEngine()</b>" <<FunctionLevel>> as m_1
+    component "LvcSemanticRestoreEngine.java::<b>Options()</b>" <<FunctionLevel>> as m_2
+    component "LvcSemanticRestoreEngine.java::<b>RewriteTarget()</b>" <<FunctionLevel>> as m_3
+    component "LvcSemanticRestoreEngine.java::<b>addMismatchSample()</b>" <<FunctionLevel>> as m_4
+    component "LvcSemanticRestoreEngine.java::<b>addPendingRewriteTarget()</b>" <<FunctionLevel>> as m_5
+    component "LvcSemanticRestoreEngine.java::<b>blockEntityRewrites()</b>" <<FunctionLevel>> as m_6
+    component "LvcSemanticRestoreEngine.java::<b>changedChunks()</b>" <<FunctionLevel>> as m_7
+    component "LvcSemanticRestoreEngine.java::<b>changedEntities()</b>" <<FunctionLevel>> as m_8
+    component "LvcSemanticRestoreEngine.java::<b>checkout()</b>" <<FunctionLevel>> as m_9
+    component "LvcSemanticRestoreEngine.java::<b>clear()</b>" <<FunctionLevel>> as m_10
+    component "LvcSemanticRestoreEngine.java::<b>clearLiveEntities()</b>" <<FunctionLevel>> as m_11
+    component "LvcSemanticRestoreEngine.java::<b>clearedEntities()</b>" <<FunctionLevel>> as m_12
+    component "LvcSemanticRestoreEngine.java::<b>currentProgress()</b>" <<FunctionLevel>> as m_13
+    component "LvcSemanticRestoreEngine.java::<b>currentTotal()</b>" <<FunctionLevel>> as m_14
+    component "LvcSemanticRestoreEngine.java::<b>discard()</b>" <<FunctionLevel>> as m_15
+    component "LvcSemanticRestoreEngine.java::<b>markRewrittenTarget()</b>" <<FunctionLevel>> as m_16
+    component "LvcSemanticRestoreEngine.java::<b>notifyWorldMutation()</b>" <<FunctionLevel>> as m_17
+    component "LvcSemanticRestoreEngine.java::<b>phaseLabel()</b>" <<FunctionLevel>> as m_18
+    component "LvcSemanticRestoreEngine.java::<b>processClientSyncStep()</b>" <<FunctionLevel>> as m_19
+    component "LvcSemanticRestoreEngine.java::<b>processEntityRestoreStep()</b>" <<FunctionLevel>> as m_20
+    component "LvcSemanticRestoreEngine.java::<b>processInitialRewriteStep()</b>" <<FunctionLevel>> as m_21
+    component "LvcSemanticRestoreEngine.java::<b>processInitialScanStep()</b>" <<FunctionLevel>> as m_22
+    component "LvcSemanticRestoreEngine.java::<b>processNextStep()</b>" <<FunctionLevel>> as m_23
+    component "LvcSemanticRestoreEngine.java::<b>realChunkDescription()</b>" <<FunctionLevel>> as m_24
+    component "LvcSemanticRestoreEngine.java::<b>realChunkKey()</b>" <<FunctionLevel>> as m_25
+    component "LvcSemanticRestoreEngine.java::<b>restoreStoredEntities()</b>" <<FunctionLevel>> as m_26
+    component "LvcSemanticRestoreEngine.java::<b>restoredBlocks()</b>" <<FunctionLevel>> as m_27
+    component "LvcSemanticRestoreEngine.java::<b>rewriteTargetWithoutSuppression()</b>" <<FunctionLevel>> as m_28
+    component "LvcSemanticRestoreEngine.java::<b>rewriteTargets()</b>" <<FunctionLevel>> as m_29
+    component "LvcSemanticRestoreEngine.java::<b>scanChunk()</b>" <<FunctionLevel>> as m_30
+    component "LvcSemanticRestoreEngine.java::<b>shouldYieldAfterStep()</b>" <<FunctionLevel>> as m_31
+    component "LvcSemanticRestoreEngine.java::<b>spawnedEntities()</b>" <<FunctionLevel>> as m_32
+    component "LvcSemanticRestoreEngine.java::<b>targetFor()</b>" <<FunctionLevel>> as m_33
+    component "LvcSemanticRestoreEngine.java::<b>withChunkContext()</b>" <<FunctionLevel>> as m_34
+    component "LvcSemanticRestoreEngine.java::<b>withPasteUpdateSuppression()</b>" <<FunctionLevel>> as m_35
+  }
+}
+
+cloud "blockEntityBytes()" as ext_3
+cloud "blockState()" as ext_4
+cloud "clearBlock()" as ext_16
+cloud "clearLiveEntitiesInTrackedArea()" as ext_6
+cloud "debug()" as ext_8
+cloud "decodeBlockEntity()" as ext_17
+cloud "describeStored()" as ext_2
+cloud "describeWorld()" as ext_1
+cloud "entities()" as ext_14
+cloud "getValue()" as ext_13
+cloud "info()" as ext_7
+cloud "isRestoredStateAcceptable()" as ext_22
+cloud "key()" as ext_9
+cloud "matches()" as ext_23
+cloud "of()" as ext_11
+cloud "parse()" as ext_19
+cloud "parseRestoreBlockState()" as ext_25
+cloud "put()" as ext_5
+cloud "read()" as ext_12
+cloud "restoreBlock()" as ext_18
+cloud "run()" as ext_26
+cloud "schedule()" as ext_10
+cloud "spawnStoredEntitiesForChunk()" as ext_15
+cloud "storedBlocks()" as ext_20
+cloud "validateRestoreTarget()" as ext_21
+cloud "withPositionContext()" as ext_24
+
+m_1 --> m_26
+m_2 <--> m_9
+m_2 <--> m_2
+m_2 <--> m_15
+m_2 <--> m_10
+m_4 --> ext_1
+m_4 --> ext_2
+m_4 --> ext_3
+m_4 --> ext_4
+m_5 <--> m_25
+m_5 --> ext_5
+m_9 <--> m_2
+m_10 <--> m_2
+m_11 --> ext_6
+m_11 --> m_17
+m_11 --> ext_7
+m_11 --> ext_8
+m_13 <--> m_14
+m_15 <--> m_2
+m_16 --> ext_9
+m_19 --> ext_10
+m_20 <--> m_11
+m_20 --> m_26
+m_21 <--> m_11
+m_21 --> ext_11
+m_21 --> m_29
+m_21 <--> m_10
+m_22 --> m_30
+m_22 --> ext_8
+m_23 <--> m_22
+m_23 <--> m_21
+m_23 <--> m_20
+m_23 <--> m_19
+m_26 --> ext_12
+m_26 --> ext_13
+m_26 --> ext_14
+m_26 --> m_17
+m_26 --> ext_15
+m_26 --> ext_8
+m_28 --> ext_16
+m_28 --> m_16
+m_28 --> ext_17
+m_28 --> ext_3
+m_28 --> ext_18
+m_29 --> m_17
+m_29 --> m_35
+m_29 --> m_28
+m_29 --> ext_8
+m_29 <--> m_24
+m_30 --> ext_12
+m_30 --> ext_13
+m_30 --> ext_19
+m_30 --> ext_20
+m_30 <--> m_33
+m_30 --> ext_21
+m_30 --> ext_22
+m_30 --> ext_23
+m_30 --> ext_3
+m_30 --> m_4
+m_30 --> m_5
+m_30 --> ext_24
+m_30 --> ext_4
+m_30 <--> m_34
+m_33 --> m_3
+m_33 --> ext_4
+m_33 --> ext_3
+m_33 --> ext_25
+m_34 --> ext_13
+m_35 --> ext_26
+@enduml

@@ -1,0 +1,259 @@
+@startuml
+
+'
+' Light theme
+'
+
+'
+' Colors
+'
+!$color_bg = "#FFFFFF"
+!$color_fg = "#000000"
+!$color_arrow = "#6b7280"
+
+!$color_primary = "#333333"
+!$color_sydd_bg = "#f0f7ff"
+!$color_sydd_border = "#a9baccff"
+!$color_sydd_main_border = "#2b6cb0"
+
+!$color_srs_bg = "#fffbea"
+!$color_srs_border = "#b7791f"
+
+!$color_component_bg = "#e2e8f0"
+!$color_component_border = "#4a5568"
+!$color_external_component_bg = "#8eb2c0"
+!$color_external_component_border = "#355360"
+
+skinparam {
+  BackgroundColor $color_bg
+
+  DefaultFontName "Segoe UI"
+  DefaultFontColor $color_fg
+
+  ArrowColor $color_arrow
+  ArrowFontSize 10
+  ArrowFontStyle bold
+
+  RectangleBackgroundColor $color_bg
+  RectangleBorderColor $color_primary
+  RectangleBorderThickness 2
+
+  ComponentBackgroundColor $color_sydd_bg
+  ComponentBorderColor $color_sydd_main_border
+  ComponentBorderThickness 2
+
+  ComponentStereotypeFontColor $color_fg
+  Shadowing false
+}
+
+skinparam rectangle<<ZC>> {
+  BackgroundColor $color_bg
+  BorderColor $color_primary
+  BorderThickness 2
+}
+
+skinparam rectangle<<SyDD>> {
+  BackgroundColor $color_sydd_bg
+  BorderColor $color_sydd_border
+  BorderThickness 2
+  BorderStyle dashed
+}
+
+skinparam rectangle<<SyDDMain>> {
+  FontStyle plain
+  BackgroundColor $color_sydd_bg
+  BorderColor $color_sydd_main_border
+  BorderThickness 2
+  BorderStyle solid
+}
+
+skinparam rectangle<<SRS>> {
+  BackgroundColor $color_srs_bg
+  BorderColor $color_srs_border
+  BorderThickness 2
+  BorderStyle solid
+}
+
+skinparam rectangle<<SRSMain>> {
+  FontStyle plain
+  BackgroundColor $color_srs_bg
+  BorderColor $color_srs_border
+  BorderThickness 2
+  BorderStyle solid
+}
+
+skinparam component<<External>> {
+  BackgroundColor $color_external_component_bg
+  BorderColor $color_external_component_border
+  BorderThickness 2
+  BorderStyle dashed
+}
+
+
+skinparam rectangle<<FileLevel>> {
+  BackgroundColor #dbeafe
+  BorderColor #2b6cb0
+  BorderThickness 2
+}
+skinparam rectangle<<ClassLevel>> {
+  BackgroundColor #eff6ff
+  BorderColor #5b7fb6
+  BorderThickness 1
+}
+skinparam component<<FunctionLevel>> {
+  BackgroundColor #f8fbff
+  BorderColor #6b8bbd
+  BorderThickness 1
+}
+
+hide stereotype
+left to right direction
+title Function Call Decomposition: main/java/me/arnavpmr/lvc/gui/GuiLvcProjectBrowser.java
+skinparam packageStyle rectangle
+
+rectangle "GuiLvcProjectBrowser.java" <<FileLevel>> as file_GuiLvcProjectBrowser {
+  rectangle "Top-Level Functions" <<ClassLevel>> as globals_GuiLvcProjectBrowser {
+    component "GuiLvcProjectBrowser.java::<b>GuiLvcProjectBrowser()</b>" <<FunctionLevel>> as m_1
+    component "GuiLvcProjectBrowser.java::<b>ProjectCreator()</b>" <<FunctionLevel>> as m_2
+    component "GuiLvcProjectBrowser.java::<b>actionPerformedWithButton()</b>" <<FunctionLevel>> as m_3
+    component "GuiLvcProjectBrowser.java::<b>calculateButtonRows()</b>" <<FunctionLevel>> as m_4
+    component "GuiLvcProjectBrowser.java::<b>confirmDeleteSelectedProject()</b>" <<FunctionLevel>> as m_5
+    component "GuiLvcProjectBrowser.java::<b>createButton()</b>" <<FunctionLevel>> as m_6
+    component "GuiLvcProjectBrowser.java::<b>createElements()</b>" <<FunctionLevel>> as m_7
+    component "GuiLvcProjectBrowser.java::<b>createListWidget()</b>" <<FunctionLevel>> as m_8
+    component "GuiLvcProjectBrowser.java::<b>createProject()</b>" <<FunctionLevel>> as m_9
+    component "GuiLvcProjectBrowser.java::<b>createWrappedButtonRow()</b>" <<FunctionLevel>> as m_10
+    component "GuiLvcProjectBrowser.java::<b>currentButtonTypes()</b>" <<FunctionLevel>> as m_11
+    component "GuiLvcProjectBrowser.java::<b>defaultDimension()</b>" <<FunctionLevel>> as m_12
+    component "GuiLvcProjectBrowser.java::<b>getBottomButtonY()</b>" <<FunctionLevel>> as m_13
+    component "GuiLvcProjectBrowser.java::<b>getBrowserButtonRightX()</b>" <<FunctionLevel>> as m_14
+    component "GuiLvcProjectBrowser.java::<b>getBrowserHeight()</b>" <<FunctionLevel>> as m_15
+    component "GuiLvcProjectBrowser.java::<b>getBrowserPanelRightX()</b>" <<FunctionLevel>> as m_16
+    component "GuiLvcProjectBrowser.java::<b>getBrowserWidth()</b>" <<FunctionLevel>> as m_17
+    component "GuiLvcProjectBrowser.java::<b>getButtonRowLeftX()</b>" <<FunctionLevel>> as m_18
+    component "GuiLvcProjectBrowser.java::<b>getButtonRowsHeight()</b>" <<FunctionLevel>> as m_19
+    component "GuiLvcProjectBrowser.java::<b>getButtonWidth()</b>" <<FunctionLevel>> as m_20
+    component "GuiLvcProjectBrowser.java::<b>getLeftButtonMaxRightX()</b>" <<FunctionLevel>> as m_21
+    component "GuiLvcProjectBrowser.java::<b>getMetadataButtonRightX()</b>" <<FunctionLevel>> as m_22
+    component "GuiLvcProjectBrowser.java::<b>getMetadataPanelRightX()</b>" <<FunctionLevel>> as m_23
+    component "GuiLvcProjectBrowser.java::<b>getPanelLeftX()</b>" <<FunctionLevel>> as m_24
+    component "GuiLvcProjectBrowser.java::<b>getSelectedProjectEntry()</b>" <<FunctionLevel>> as m_25
+    component "GuiLvcProjectBrowser.java::<b>getSelectionListener()</b>" <<FunctionLevel>> as m_26
+    component "GuiLvcProjectBrowser.java::<b>hasButton()</b>" <<FunctionLevel>> as m_27
+    component "GuiLvcProjectBrowser.java::<b>initGui()</b>" <<FunctionLevel>> as m_28
+    component "GuiLvcProjectBrowser.java::<b>onActionCancelled()</b>" <<FunctionLevel>> as m_29
+    component "GuiLvcProjectBrowser.java::<b>onActionConfirmed()</b>" <<FunctionLevel>> as m_30
+    component "GuiLvcProjectBrowser.java::<b>onSelectionChange()</b>" <<FunctionLevel>> as m_31
+    component "GuiLvcProjectBrowser.java::<b>openSelectedProject()</b>" <<FunctionLevel>> as m_32
+    component "GuiLvcProjectBrowser.java::<b>promptCreateProject()</b>" <<FunctionLevel>> as m_33
+    component "GuiLvcProjectBrowser.java::<b>reCreateGuiElements()</b>" <<FunctionLevel>> as m_34
+    component "GuiLvcProjectBrowser.java::<b>shouldAnchorLitematicaMenu()</b>" <<FunctionLevel>> as m_35
+    component "GuiLvcProjectBrowser.java::<b>shouldAnchorRight()</b>" <<FunctionLevel>> as m_36
+    component "GuiLvcProjectBrowser.java::<b>showNotImplemented()</b>" <<FunctionLevel>> as m_37
+    component "GuiLvcProjectBrowser.java::<b>validateProjectName()</b>" <<FunctionLevel>> as m_38
+  }
+}
+
+cloud "GuiLvcProjectManager()" as ext_17
+cloud "WidgetLvcProjectRepositoryBrowser()" as ext_11
+cloud "addButton()" as ext_9
+cloud "clearProjectSelection()" as ext_16
+cloud "createEmptyProject()" as ext_5
+cloud "debug()" as ext_1
+cloud "deleteProject()" as ext_15
+cloud "dimensionId()" as ext_8
+cloud "exists()" as ext_4
+cloud "getBrowserPanelWidthForTotalWidth()" as ext_13
+cloud "getInstance()" as ext_3
+cloud "getListY()" as ext_12
+cloud "getWidth()" as ext_10
+cloud "repositoryDirectory()" as ext_2
+cloud "show()" as ext_6
+cloud "showTaskError()" as ext_7
+cloud "type()" as ext_14
+
+m_2 <--> m_38
+m_2 --> ext_1
+m_2 --> ext_2
+m_2 --> ext_3
+m_2 --> ext_4
+m_2 --> m_9
+m_2 --> ext_5
+m_2 <--> m_12
+m_2 --> m_34
+m_2 --> ext_6
+m_2 --> ext_7
+m_2 --> ext_8
+m_3 --> m_37
+m_3 --> m_32
+m_3 --> m_5
+m_4 <--> m_18
+m_4 <--> m_21
+m_4 <--> m_36
+m_4 <--> m_20
+m_5 <--> m_25
+m_6 --> ext_9
+m_6 --> ext_10
+m_7 --> m_10
+m_7 <--> m_13
+m_7 <--> m_11
+m_8 --> ext_11
+m_8 <--> m_26
+m_9 --> ext_5
+m_9 --> ext_3
+m_9 <--> m_12
+m_9 --> m_34
+m_9 --> ext_6
+m_9 --> ext_1
+m_9 --> ext_7
+m_10 <--> m_18
+m_10 <--> m_21
+m_10 <--> m_35
+m_10 <--> m_6
+m_10 <--> m_22
+m_10 <--> m_20
+m_10 <--> m_36
+m_11 <--> m_25
+m_12 --> ext_3
+m_12 --> ext_8
+m_13 <--> m_19
+m_14 <--> m_16
+m_15 <--> m_13
+m_15 --> ext_12
+m_16 <--> m_24
+m_16 --> ext_13
+m_16 <--> m_17
+m_18 <--> m_24
+m_20 --> ext_10
+m_21 <--> m_35
+m_21 <--> m_22
+m_21 <--> m_20
+m_21 <--> m_14
+m_22 <--> m_23
+m_23 <--> m_24
+m_23 <--> m_17
+m_25 --> ext_14
+m_28 <--> m_4
+m_28 <--> m_11
+m_28 --> m_28
+m_28 --> m_7
+m_30 --> ext_15
+m_30 --> ext_3
+m_30 --> ext_16
+m_30 --> m_34
+m_30 --> ext_6
+m_30 --> ext_7
+m_31 --> m_34
+m_32 <--> m_25
+m_32 --> ext_17
+m_33 <--> m_2
+m_34 --> m_7
+m_35 <--> m_17
+m_35 <--> m_27
+m_36 <--> m_35
+m_38 --> ext_1
+m_38 <--> m_38
+m_38 --> ext_2
+m_38 --> ext_3
+m_38 --> ext_4
+@enduml

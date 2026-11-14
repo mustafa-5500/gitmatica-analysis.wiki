@@ -1,0 +1,237 @@
+@startuml
+
+'
+' Light theme
+'
+
+'
+' Colors
+'
+!$color_bg = "#FFFFFF"
+!$color_fg = "#000000"
+!$color_arrow = "#6b7280"
+
+!$color_primary = "#333333"
+!$color_sydd_bg = "#f0f7ff"
+!$color_sydd_border = "#a9baccff"
+!$color_sydd_main_border = "#2b6cb0"
+
+!$color_srs_bg = "#fffbea"
+!$color_srs_border = "#b7791f"
+
+!$color_component_bg = "#e2e8f0"
+!$color_component_border = "#4a5568"
+!$color_external_component_bg = "#8eb2c0"
+!$color_external_component_border = "#355360"
+
+skinparam {
+  BackgroundColor $color_bg
+
+  DefaultFontName "Segoe UI"
+  DefaultFontColor $color_fg
+
+  ArrowColor $color_arrow
+  ArrowFontSize 10
+  ArrowFontStyle bold
+
+  RectangleBackgroundColor $color_bg
+  RectangleBorderColor $color_primary
+  RectangleBorderThickness 2
+
+  ComponentBackgroundColor $color_sydd_bg
+  ComponentBorderColor $color_sydd_main_border
+  ComponentBorderThickness 2
+
+  ComponentStereotypeFontColor $color_fg
+  Shadowing false
+}
+
+skinparam rectangle<<ZC>> {
+  BackgroundColor $color_bg
+  BorderColor $color_primary
+  BorderThickness 2
+}
+
+skinparam rectangle<<SyDD>> {
+  BackgroundColor $color_sydd_bg
+  BorderColor $color_sydd_border
+  BorderThickness 2
+  BorderStyle dashed
+}
+
+skinparam rectangle<<SyDDMain>> {
+  FontStyle plain
+  BackgroundColor $color_sydd_bg
+  BorderColor $color_sydd_main_border
+  BorderThickness 2
+  BorderStyle solid
+}
+
+skinparam rectangle<<SRS>> {
+  BackgroundColor $color_srs_bg
+  BorderColor $color_srs_border
+  BorderThickness 2
+  BorderStyle solid
+}
+
+skinparam rectangle<<SRSMain>> {
+  FontStyle plain
+  BackgroundColor $color_srs_bg
+  BorderColor $color_srs_border
+  BorderThickness 2
+  BorderStyle solid
+}
+
+skinparam component<<External>> {
+  BackgroundColor $color_external_component_bg
+  BorderColor $color_external_component_border
+  BorderThickness 2
+  BorderStyle dashed
+}
+
+
+skinparam rectangle<<FileLevel>> {
+  BackgroundColor #dbeafe
+  BorderColor #2b6cb0
+  BorderThickness 2
+}
+skinparam rectangle<<ClassLevel>> {
+  BackgroundColor #eff6ff
+  BorderColor #5b7fb6
+  BorderThickness 1
+}
+skinparam component<<FunctionLevel>> {
+  BackgroundColor #f8fbff
+  BorderColor #6b8bbd
+  BorderThickness 1
+}
+
+hide stereotype
+left to right direction
+title Function Call Decomposition: main/java/me/arnavpmr/lvc/task/LvcSemanticOverlayTask.java
+skinparam packageStyle rectangle
+
+rectangle "LvcSemanticOverlayTask.java" <<FileLevel>> as file_LvcSemanticOverlayTask {
+  rectangle "Top-Level Functions" <<ClassLevel>> as globals_LvcSemanticOverlayTask {
+    component "LvcSemanticOverlayTask.java::<b>LvcSemanticOverlayTask()</b>" <<FunctionLevel>> as m_1
+    component "LvcSemanticOverlayTask.java::<b>elapsedMillis()</b>" <<FunctionLevel>> as m_2
+    component "LvcSemanticOverlayTask.java::<b>init()</b>" <<FunctionLevel>> as m_3
+    component "LvcSemanticOverlayTask.java::<b>isForRepository()</b>" <<FunctionLevel>> as m_4
+    component "LvcSemanticOverlayTask.java::<b>overlaySourceDescription()</b>" <<FunctionLevel>> as m_5
+    component "LvcSemanticOverlayTask.java::<b>readCommittedManifest()</b>" <<FunctionLevel>> as m_6
+    component "LvcSemanticOverlayTask.java::<b>readSourceObject()</b>" <<FunctionLevel>> as m_7
+    component "LvcSemanticOverlayTask.java::<b>requireBuildSession()</b>" <<FunctionLevel>> as m_8
+    component "LvcSemanticOverlayTask.java::<b>requireCacheFile()</b>" <<FunctionLevel>> as m_9
+    component "LvcSemanticOverlayTask.java::<b>requireCachedSchematic()</b>" <<FunctionLevel>> as m_10
+    component "LvcSemanticOverlayTask.java::<b>requireManifest()</b>" <<FunctionLevel>> as m_11
+    component "LvcSemanticOverlayTask.java::<b>requireOverlayName()</b>" <<FunctionLevel>> as m_12
+    component "LvcSemanticOverlayTask.java::<b>requirePlacementState()</b>" <<FunctionLevel>> as m_13
+    component "LvcSemanticOverlayTask.java::<b>requireRepository()</b>" <<FunctionLevel>> as m_14
+    component "LvcSemanticOverlayTask.java::<b>requireRevisionTarget()</b>" <<FunctionLevel>> as m_15
+    component "LvcSemanticOverlayTask.java::<b>requireSiteId()</b>" <<FunctionLevel>> as m_16
+    component "LvcSemanticOverlayTask.java::<b>requireSourceCommit()</b>" <<FunctionLevel>> as m_17
+    component "LvcSemanticOverlayTask.java::<b>result()</b>" <<FunctionLevel>> as m_18
+    component "LvcSemanticOverlayTask.java::<b>shouldContinueWithinTick()</b>" <<FunctionLevel>> as m_19
+    component "LvcSemanticOverlayTask.java::<b>shouldUseCommittedHeadSource()</b>" <<FunctionLevel>> as m_20
+    component "LvcSemanticOverlayTask.java::<b>step()</b>" <<FunctionLevel>> as m_21
+    component "LvcSemanticOverlayTask.java::<b>stop()</b>" <<FunctionLevel>> as m_22
+    component "LvcSemanticOverlayTask.java::<b>updateProgressHud()</b>" <<FunctionLevel>> as m_23
+    component "LvcSemanticOverlayTask.java::<b>validateRevisionHead()</b>" <<FunctionLevel>> as m_24
+  }
+}
+
+cloud "addSemanticTrackingOverlay()" as ext_31
+cloud "addSemanticTrackingOverlayForRevision()" as ext_30
+cloud "beginSchematicBuild()" as ext_11
+cloud "buildAirSchematic()" as ext_9
+cloud "clear()" as ext_33
+cloud "close()" as ext_32
+cloud "debug()" as ext_12
+cloud "defaultSiteId()" as ext_3
+cloud "displayName()" as ext_6
+cloud "fail()" as ext_15
+cloud "getDisplayName()" as ext_34
+cloud "handle()" as ext_13
+cloud "hasUncommittedChanges()" as ext_22
+cloud "isComplete()" as ext_27
+cloud "isSemanticTrackingCacheCurrent()" as ext_10
+cloud "normalize()" as ext_16
+cloud "objectRepositoryPath()" as ext_21
+cloud "processNextChunk()" as ext_28
+cloud "processedChunks()" as ext_35
+cloud "readCommitFile()" as ext_20
+cloud "readCommitManifest()" as ext_18
+cloud "readManifest()" as ext_2
+cloud "readObject()" as ext_19
+cloud "reloadLitematicaSchematic()" as ext_25
+cloud "removeTrackingOverlay()" as ext_24
+cloud "resolve()" as ext_1
+cloud "resolveCommit()" as ext_17
+cloud "resolveHead()" as ext_23
+cloud "resolveLootPreviewWorld()" as ext_8
+cloud "resolveSitePlacementForTrackingOverlay()" as ext_4
+cloud "semanticTrackingCachePath()" as ext_26
+cloud "site()" as ext_5
+cloud "totalChunks()" as ext_14
+cloud "trackingOverlayDisplayName()" as ext_7
+cloud "writeSemanticTrackingCacheFile()" as ext_29
+
+m_3 --> ext_1
+m_3 <--> m_6
+m_3 <--> m_20
+m_3 --> ext_2
+m_3 --> ext_3
+m_3 --> ext_4
+m_3 --> ext_5
+m_3 --> ext_6
+m_3 --> ext_7
+m_3 --> ext_8
+m_3 --> ext_9
+m_3 --> ext_10
+m_3 --> ext_11
+m_3 --> ext_12
+m_3 --> ext_13
+m_3 <--> m_5
+m_3 --> ext_14
+m_3 --> m_23
+m_3 --> ext_15
+m_4 --> ext_16
+m_6 --> ext_17
+m_6 --> ext_18
+m_7 --> ext_19
+m_7 --> ext_20
+m_7 <--> m_14
+m_7 <--> m_17
+m_7 --> ext_21
+m_20 --> ext_22
+m_20 --> ext_23
+m_21 --> ext_24
+m_21 --> ext_25
+m_21 --> ext_26
+m_21 --> ext_11
+m_21 <--> m_11
+m_21 <--> m_16
+m_21 <--> m_13
+m_21 <--> m_12
+m_21 --> ext_12
+m_21 --> ext_13
+m_21 <--> m_2
+m_21 <--> m_8
+m_21 --> ext_27
+m_21 --> ext_28
+m_21 --> m_24
+m_21 <--> m_18
+m_21 <--> m_10
+m_21 --> ext_29
+m_21 <--> m_9
+m_21 <--> m_15
+m_21 --> ext_30
+m_21 --> ext_31
+m_22 --> m_22
+m_22 --> ext_32
+m_23 --> ext_33
+m_23 --> ext_34
+m_23 --> ext_35
+m_23 --> ext_14
+m_24 --> ext_23
+@enduml

@@ -1,0 +1,265 @@
+@startuml
+
+'
+' Light theme
+'
+
+'
+' Colors
+'
+!$color_bg = "#FFFFFF"
+!$color_fg = "#000000"
+!$color_arrow = "#6b7280"
+
+!$color_primary = "#333333"
+!$color_sydd_bg = "#f0f7ff"
+!$color_sydd_border = "#a9baccff"
+!$color_sydd_main_border = "#2b6cb0"
+
+!$color_srs_bg = "#fffbea"
+!$color_srs_border = "#b7791f"
+
+!$color_component_bg = "#e2e8f0"
+!$color_component_border = "#4a5568"
+!$color_external_component_bg = "#8eb2c0"
+!$color_external_component_border = "#355360"
+
+skinparam {
+  BackgroundColor $color_bg
+
+  DefaultFontName "Segoe UI"
+  DefaultFontColor $color_fg
+
+  ArrowColor $color_arrow
+  ArrowFontSize 10
+  ArrowFontStyle bold
+
+  RectangleBackgroundColor $color_bg
+  RectangleBorderColor $color_primary
+  RectangleBorderThickness 2
+
+  ComponentBackgroundColor $color_sydd_bg
+  ComponentBorderColor $color_sydd_main_border
+  ComponentBorderThickness 2
+
+  ComponentStereotypeFontColor $color_fg
+  Shadowing false
+}
+
+skinparam rectangle<<ZC>> {
+  BackgroundColor $color_bg
+  BorderColor $color_primary
+  BorderThickness 2
+}
+
+skinparam rectangle<<SyDD>> {
+  BackgroundColor $color_sydd_bg
+  BorderColor $color_sydd_border
+  BorderThickness 2
+  BorderStyle dashed
+}
+
+skinparam rectangle<<SyDDMain>> {
+  FontStyle plain
+  BackgroundColor $color_sydd_bg
+  BorderColor $color_sydd_main_border
+  BorderThickness 2
+  BorderStyle solid
+}
+
+skinparam rectangle<<SRS>> {
+  BackgroundColor $color_srs_bg
+  BorderColor $color_srs_border
+  BorderThickness 2
+  BorderStyle solid
+}
+
+skinparam rectangle<<SRSMain>> {
+  FontStyle plain
+  BackgroundColor $color_srs_bg
+  BorderColor $color_srs_border
+  BorderThickness 2
+  BorderStyle solid
+}
+
+skinparam component<<External>> {
+  BackgroundColor $color_external_component_bg
+  BorderColor $color_external_component_border
+  BorderThickness 2
+  BorderStyle dashed
+}
+
+
+skinparam rectangle<<FileLevel>> {
+  BackgroundColor #dbeafe
+  BorderColor #2b6cb0
+  BorderThickness 2
+}
+skinparam rectangle<<ClassLevel>> {
+  BackgroundColor #eff6ff
+  BorderColor #5b7fb6
+  BorderThickness 1
+}
+skinparam component<<FunctionLevel>> {
+  BackgroundColor #f8fbff
+  BorderColor #6b8bbd
+  BorderThickness 1
+}
+
+hide stereotype
+left to right direction
+title Function Call Decomposition: main/java/me/arnavpmr/lvc/task/LvcSemanticCommitTask.java
+skinparam packageStyle rectangle
+
+rectangle "LvcSemanticCommitTask.java" <<FileLevel>> as file_LvcSemanticCommitTask {
+  rectangle "Top-Level Functions" <<ClassLevel>> as globals_LvcSemanticCommitTask {
+    component "LvcSemanticCommitTask.java::<b>LvcSemanticCommitTask()</b>" <<FunctionLevel>> as m_1
+    component "LvcSemanticCommitTask.java::<b>Result()</b>" <<FunctionLevel>> as m_2
+    component "LvcSemanticCommitTask.java::<b>captureSite()</b>" <<FunctionLevel>> as m_3
+    component "LvcSemanticCommitTask.java::<b>commitCapture()</b>" <<FunctionLevel>> as m_4
+    component "LvcSemanticCommitTask.java::<b>init()</b>" <<FunctionLevel>> as m_5
+    component "LvcSemanticCommitTask.java::<b>logLossyBlockEntityCapture()</b>" <<FunctionLevel>> as m_6
+    component "LvcSemanticCommitTask.java::<b>logSaveVersionMismatchSamples()</b>" <<FunctionLevel>> as m_7
+    component "LvcSemanticCommitTask.java::<b>requireBackend()</b>" <<FunctionLevel>> as m_8
+    component "LvcSemanticCommitTask.java::<b>requireCaptureSession()</b>" <<FunctionLevel>> as m_9
+    component "LvcSemanticCommitTask.java::<b>requireStagingStore()</b>" <<FunctionLevel>> as m_10
+    component "LvcSemanticCommitTask.java::<b>result()</b>" <<FunctionLevel>> as m_11
+    component "LvcSemanticCommitTask.java::<b>shouldContinueWithinTick()</b>" <<FunctionLevel>> as m_12
+    component "LvcSemanticCommitTask.java::<b>step()</b>" <<FunctionLevel>> as m_13
+    component "LvcSemanticCommitTask.java::<b>stop()</b>" <<FunctionLevel>> as m_14
+    component "LvcSemanticCommitTask.java::<b>updateProgressHud()</b>" <<FunctionLevel>> as m_15
+    component "LvcSemanticCommitTask.java::<b>waitForServuxChunkIfNeeded()</b>" <<FunctionLevel>> as m_16
+  }
+}
+
+cloud "LvcCaptureSession()" as ext_14
+cloud "LvcChunkStagingStore()" as ext_10
+cloud "blockEntityReadAttempts()" as ext_29
+cloud "blockEntityRecords()" as ext_28
+cloud "capturesBlockEntities()" as ext_22
+cloud "capturesEntities()" as ext_23
+cloud "changedChunks()" as ext_34
+cloud "clean()" as ext_32
+cloud "cleanup()" as ext_36
+cloud "clear()" as ext_44
+cloud "commit()" as ext_2
+cloud "commitSiteFromCapture()" as ext_3
+cloud "compare()" as ext_31
+cloud "computeTrackedHashesFromFullObjects()" as ext_30
+cloud "countBlockEntityRecords()" as ext_26
+cloud "create()" as ext_13
+cloud "createReader()" as ext_15
+cloud "debug()" as ext_17
+cloud "delete()" as ext_37
+cloud "ensureReadyForCurrentChunk()" as ext_47
+cloud "fail()" as ext_25
+cloud "fullHashContentBytes()" as ext_40
+cloud "getDisplayName()" as ext_45
+cloud "handle()" as ext_12
+cloud "id()" as ext_20
+cloud "info()" as ext_27
+cloud "isComplete()" as ext_38
+cloud "lossy()" as ext_21
+cloud "origin()" as ext_18
+cloud "placement()" as ext_6
+cloud "processNextChunk()" as ext_39
+cloud "processedChunks()" as ext_46
+cloud "publish()" as ext_43
+cloud "readActiveProject()" as ext_4
+cloud "resolve()" as ext_9
+cloud "sample()" as ext_33
+cloud "saveVersionHasNoCommitChanges()" as ext_42
+cloud "site()" as ext_7
+cloud "stagingDirectory()" as ext_11
+cloud "storedObjectBytes()" as ext_41
+cloud "summary()" as ext_35
+cloud "totalChunks()" as ext_19
+cloud "totalColumns()" as ext_24
+cloud "updateSiteAreasFromCapture()" as ext_1
+cloud "validatePlacementDimension()" as ext_5
+cloud "withRegions()" as ext_8
+cloud "write()" as ext_16
+
+m_4 --> ext_1
+m_4 --> ext_2
+m_4 --> ext_3
+m_5 --> ext_4
+m_5 --> ext_5
+m_5 --> ext_6
+m_5 --> ext_7
+m_5 --> ext_8
+m_5 --> ext_9
+m_5 --> ext_10
+m_5 --> ext_11
+m_5 --> ext_12
+m_5 --> ext_13
+m_5 --> ext_14
+m_5 --> ext_15
+m_5 --> ext_16
+m_5 --> ext_17
+m_5 --> ext_18
+m_5 --> ext_19
+m_5 --> ext_20
+m_5 --> ext_21
+m_5 --> ext_22
+m_5 --> ext_23
+m_5 --> ext_24
+m_5 --> m_15
+m_5 --> ext_25
+m_6 <--> m_8
+m_6 --> ext_22
+m_6 --> ext_26
+m_6 <--> m_3
+m_6 --> ext_27
+m_6 --> ext_12
+m_6 --> ext_20
+m_6 --> ext_28
+m_6 --> ext_29
+m_6 --> ext_17
+m_7 --> ext_30
+m_7 <--> m_3
+m_7 --> ext_31
+m_7 --> ext_32
+m_7 --> ext_33
+m_7 --> ext_6
+m_7 --> ext_27
+m_7 --> ext_12
+m_7 --> ext_34
+m_7 --> ext_35
+m_11 <--> m_10
+m_11 --> ext_36
+m_11 --> ext_37
+m_11 --> m_2
+m_11 <--> m_3
+m_11 <--> m_8
+m_11 --> ext_21
+m_13 <--> m_9
+m_13 --> ext_38
+m_13 <--> m_16
+m_13 --> ext_39
+m_13 <--> m_11
+m_13 --> ext_17
+m_13 --> ext_12
+m_13 --> ext_19
+m_13 --> ext_40
+m_13 --> ext_41
+m_13 --> ext_29
+m_13 --> ext_28
+m_13 --> m_6
+m_13 --> m_7
+m_13 --> ext_42
+m_13 <--> m_3
+m_13 <--> m_10
+m_13 --> ext_43
+m_13 <--> m_4
+m_14 --> m_14
+m_14 --> ext_36
+m_14 --> ext_37
+m_15 --> ext_44
+m_15 --> ext_45
+m_15 --> ext_46
+m_15 --> ext_19
+m_16 <--> m_8
+m_16 --> ext_47
+m_16 --> ext_12
+@enduml

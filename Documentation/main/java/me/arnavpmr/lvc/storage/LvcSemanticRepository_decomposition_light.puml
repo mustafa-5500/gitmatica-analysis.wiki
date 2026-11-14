@@ -1,0 +1,288 @@
+@startuml
+
+'
+' Light theme
+'
+
+'
+' Colors
+'
+!$color_bg = "#FFFFFF"
+!$color_fg = "#000000"
+!$color_arrow = "#6b7280"
+
+!$color_primary = "#333333"
+!$color_sydd_bg = "#f0f7ff"
+!$color_sydd_border = "#a9baccff"
+!$color_sydd_main_border = "#2b6cb0"
+
+!$color_srs_bg = "#fffbea"
+!$color_srs_border = "#b7791f"
+
+!$color_component_bg = "#e2e8f0"
+!$color_component_border = "#4a5568"
+!$color_external_component_bg = "#8eb2c0"
+!$color_external_component_border = "#355360"
+
+skinparam {
+  BackgroundColor $color_bg
+
+  DefaultFontName "Segoe UI"
+  DefaultFontColor $color_fg
+
+  ArrowColor $color_arrow
+  ArrowFontSize 10
+  ArrowFontStyle bold
+
+  RectangleBackgroundColor $color_bg
+  RectangleBorderColor $color_primary
+  RectangleBorderThickness 2
+
+  ComponentBackgroundColor $color_sydd_bg
+  ComponentBorderColor $color_sydd_main_border
+  ComponentBorderThickness 2
+
+  ComponentStereotypeFontColor $color_fg
+  Shadowing false
+}
+
+skinparam rectangle<<ZC>> {
+  BackgroundColor $color_bg
+  BorderColor $color_primary
+  BorderThickness 2
+}
+
+skinparam rectangle<<SyDD>> {
+  BackgroundColor $color_sydd_bg
+  BorderColor $color_sydd_border
+  BorderThickness 2
+  BorderStyle dashed
+}
+
+skinparam rectangle<<SyDDMain>> {
+  FontStyle plain
+  BackgroundColor $color_sydd_bg
+  BorderColor $color_sydd_main_border
+  BorderThickness 2
+  BorderStyle solid
+}
+
+skinparam rectangle<<SRS>> {
+  BackgroundColor $color_srs_bg
+  BorderColor $color_srs_border
+  BorderThickness 2
+  BorderStyle solid
+}
+
+skinparam rectangle<<SRSMain>> {
+  FontStyle plain
+  BackgroundColor $color_srs_bg
+  BorderColor $color_srs_border
+  BorderThickness 2
+  BorderStyle solid
+}
+
+skinparam component<<External>> {
+  BackgroundColor $color_external_component_bg
+  BorderColor $color_external_component_border
+  BorderThickness 2
+  BorderStyle dashed
+}
+
+
+skinparam rectangle<<FileLevel>> {
+  BackgroundColor #dbeafe
+  BorderColor #2b6cb0
+  BorderThickness 2
+}
+skinparam rectangle<<ClassLevel>> {
+  BackgroundColor #eff6ff
+  BorderColor #5b7fb6
+  BorderThickness 1
+}
+skinparam component<<FunctionLevel>> {
+  BackgroundColor #f8fbff
+  BorderColor #6b8bbd
+  BorderThickness 1
+}
+
+hide stereotype
+left to right direction
+title Function Call Decomposition: main/java/me/arnavpmr/lvc/storage/LvcSemanticRepository.java
+skinparam packageStyle rectangle
+
+rectangle "LvcSemanticRepository.java" <<FileLevel>> as file_LvcSemanticRepository {
+  rectangle "Top-Level Functions" <<ClassLevel>> as globals_LvcSemanticRepository {
+    component "LvcSemanticRepository.java::<b>CommitResult()</b>" <<FunctionLevel>> as m_1
+    component "LvcSemanticRepository.java::<b>EmptyProjectResult()</b>" <<FunctionLevel>> as m_2
+    component "LvcSemanticRepository.java::<b>LvcSemanticRepository()</b>" <<FunctionLevel>> as m_3
+    component "LvcSemanticRepository.java::<b>commitSemanticFiles()</b>" <<FunctionLevel>> as m_4
+    component "LvcSemanticRepository.java::<b>commitSite()</b>" <<FunctionLevel>> as m_5
+    component "LvcSemanticRepository.java::<b>commitSiteFromCapture()</b>" <<FunctionLevel>> as m_6
+    component "LvcSemanticRepository.java::<b>computeTrackedHashesFromFullObjects()</b>" <<FunctionLevel>> as m_7
+    component "LvcSemanticRepository.java::<b>contentSummary()</b>" <<FunctionLevel>> as m_8
+    component "LvcSemanticRepository.java::<b>countBlockEntityRecords()</b>" <<FunctionLevel>> as m_9
+    component "LvcSemanticRepository.java::<b>defaultSiteId()</b>" <<FunctionLevel>> as m_10
+    component "LvcSemanticRepository.java::<b>hashIndexesLastModified()</b>" <<FunctionLevel>> as m_11
+    component "LvcSemanticRepository.java::<b>hydrateHashIndexes()</b>" <<FunctionLevel>> as m_12
+    component "LvcSemanticRepository.java::<b>initEmptyProject()</b>" <<FunctionLevel>> as m_13
+    component "LvcSemanticRepository.java::<b>initGitRepository()</b>" <<FunctionLevel>> as m_14
+    component "LvcSemanticRepository.java::<b>initProject()</b>" <<FunctionLevel>> as m_15
+    component "LvcSemanticRepository.java::<b>initProjectFromCapture()</b>" <<FunctionLevel>> as m_16
+    component "LvcSemanticRepository.java::<b>isSemanticProject()</b>" <<FunctionLevel>> as m_17
+    component "LvcSemanticRepository.java::<b>logSerializedContentIgnored()</b>" <<FunctionLevel>> as m_18
+    component "LvcSemanticRepository.java::<b>readCommitManifest()</b>" <<FunctionLevel>> as m_19
+    component "LvcSemanticRepository.java::<b>readManifest()</b>" <<FunctionLevel>> as m_20
+    component "LvcSemanticRepository.java::<b>resolveVersionedPath()</b>" <<FunctionLevel>> as m_21
+    component "LvcSemanticRepository.java::<b>saveVersionHasNoCommitChanges()</b>" <<FunctionLevel>> as m_22
+    component "LvcSemanticRepository.java::<b>totalHashRefs()</b>" <<FunctionLevel>> as m_23
+    component "LvcSemanticRepository.java::<b>updateSiteAreas()</b>" <<FunctionLevel>> as m_24
+    component "LvcSemanticRepository.java::<b>updateSiteAreasFromCapture()</b>" <<FunctionLevel>> as m_25
+    component "LvcSemanticRepository.java::<b>writeHashIndexes()</b>" <<FunctionLevel>> as m_26
+    component "LvcSemanticRepository.java::<b>writeVersionedProjectFiles()</b>" <<FunctionLevel>> as m_27
+  }
+}
+
+cloud "LvcManifest()" as ext_21
+cloud "blockEntities()" as ext_17
+cloud "captureSite()" as ext_5
+cloud "commitFilePatterns()" as ext_1
+cloud "create()" as ext_23
+cloud "debug()" as ext_16
+cloud "decode()" as ext_9
+cloud "encode()" as ext_36
+cloud "encodeTrackedBlockStateContent()" as ext_12
+cloud "encodeTrackedContent()" as ext_11
+cloud "getValue()" as ext_8
+cloud "hasLegacySerializedContent()" as ext_26
+cloud "hasUncommittedChanges()" as ext_31
+cloud "id()" as ext_18
+cloud "init()" as ext_25
+cloud "normalize()" as ext_30
+cloud "objectId()" as ext_13
+cloud "of()" as ext_2
+cloud "pruneChangedObjects()" as ext_7
+cloud "put()" as ext_14
+cloud "read()" as ext_19
+cloud "readCommitFile()" as ext_28
+cloud "readCommitTextFile()" as ext_27
+cloud "readObject()" as ext_10
+cloud "readString()" as ext_29
+cloud "resolve()" as ext_24
+cloud "scanSite()" as ext_4
+cloud "site()" as ext_3
+cloud "trackedHashesForComparison()" as ext_15
+cloud "validate()" as ext_22
+cloud "withHashRefs()" as ext_20
+cloud "withRegions()" as ext_32
+cloud "withSite()" as ext_33
+cloud "withSiteHashRefs()" as ext_6
+cloud "write()" as ext_34
+cloud "writeString()" as ext_35
+
+m_4 --> ext_1
+m_4 --> ext_2
+m_5 --> ext_3
+m_5 --> ext_4
+m_5 <--> m_22
+m_5 --> m_1
+m_5 --> ext_5
+m_5 <--> m_6
+m_6 --> ext_6
+m_6 --> m_27
+m_6 --> ext_7
+m_6 <--> m_4
+m_6 --> m_1
+m_7 --> ext_8
+m_7 --> ext_9
+m_7 --> ext_10
+m_7 --> ext_11
+m_7 --> ext_12
+m_7 --> ext_13
+m_7 --> ext_14
+m_7 --> ext_15
+m_7 --> ext_16
+m_9 --> ext_9
+m_9 --> ext_10
+m_9 --> ext_17
+m_10 --> ext_18
+m_11 <--> m_21
+m_12 --> ext_19
+m_12 --> ext_9
+m_12 --> ext_16
+m_12 --> ext_20
+m_12 --> ext_21
+m_12 --> ext_22
+m_13 --> ext_23
+m_13 --> ext_2
+m_13 --> m_27
+m_13 --> m_14
+m_13 --> m_2
+m_14 --> ext_24
+m_14 --> ext_25
+m_15 --> ext_23
+m_15 --> ext_2
+m_15 --> ext_5
+m_15 --> ext_6
+m_15 --> ext_18
+m_15 --> m_27
+m_15 <--> m_4
+m_15 --> m_1
+m_16 --> ext_23
+m_16 --> ext_2
+m_16 --> ext_6
+m_16 --> ext_18
+m_16 --> m_27
+m_16 <--> m_4
+m_16 --> m_1
+m_17 --> ext_24
+m_18 --> ext_26
+m_18 --> ext_16
+m_19 --> ext_27
+m_19 --> m_18
+m_19 --> ext_9
+m_19 <--> m_12
+m_19 --> ext_28
+m_19 --> ext_16
+m_19 <--> m_23
+m_19 <--> m_8
+m_20 --> ext_29
+m_20 --> ext_24
+m_20 --> m_18
+m_20 --> ext_9
+m_20 <--> m_12
+m_20 <--> m_21
+m_20 --> ext_16
+m_20 <--> m_23
+m_20 <--> m_8
+m_21 --> ext_30
+m_21 --> ext_24
+m_22 <--> m_7
+m_22 --> ext_31
+m_22 --> ext_16
+m_22 --> ext_18
+m_24 --> ext_3
+m_24 --> ext_32
+m_24 --> ext_5
+m_24 <--> m_25
+m_25 --> ext_3
+m_25 --> ext_32
+m_25 --> ext_33
+m_25 --> ext_20
+m_25 --> m_27
+m_25 --> ext_7
+m_25 <--> m_4
+m_25 --> m_1
+m_26 <--> m_21
+m_26 --> ext_34
+m_26 --> ext_15
+m_26 --> ext_16
+m_26 --> ext_18
+m_27 --> m_26
+m_27 --> ext_35
+m_27 --> ext_24
+m_27 --> ext_36
+m_27 --> ext_16
+m_27 <--> m_23
+m_27 <--> m_8
+@enduml

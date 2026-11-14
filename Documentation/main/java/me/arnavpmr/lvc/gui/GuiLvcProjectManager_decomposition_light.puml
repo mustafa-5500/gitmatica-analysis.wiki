@@ -1,0 +1,356 @@
+@startuml
+
+'
+' Light theme
+'
+
+'
+' Colors
+'
+!$color_bg = "#FFFFFF"
+!$color_fg = "#000000"
+!$color_arrow = "#6b7280"
+
+!$color_primary = "#333333"
+!$color_sydd_bg = "#f0f7ff"
+!$color_sydd_border = "#a9baccff"
+!$color_sydd_main_border = "#2b6cb0"
+
+!$color_srs_bg = "#fffbea"
+!$color_srs_border = "#b7791f"
+
+!$color_component_bg = "#e2e8f0"
+!$color_component_border = "#4a5568"
+!$color_external_component_bg = "#8eb2c0"
+!$color_external_component_border = "#355360"
+
+skinparam {
+  BackgroundColor $color_bg
+
+  DefaultFontName "Segoe UI"
+  DefaultFontColor $color_fg
+
+  ArrowColor $color_arrow
+  ArrowFontSize 10
+  ArrowFontStyle bold
+
+  RectangleBackgroundColor $color_bg
+  RectangleBorderColor $color_primary
+  RectangleBorderThickness 2
+
+  ComponentBackgroundColor $color_sydd_bg
+  ComponentBorderColor $color_sydd_main_border
+  ComponentBorderThickness 2
+
+  ComponentStereotypeFontColor $color_fg
+  Shadowing false
+}
+
+skinparam rectangle<<ZC>> {
+  BackgroundColor $color_bg
+  BorderColor $color_primary
+  BorderThickness 2
+}
+
+skinparam rectangle<<SyDD>> {
+  BackgroundColor $color_sydd_bg
+  BorderColor $color_sydd_border
+  BorderThickness 2
+  BorderStyle dashed
+}
+
+skinparam rectangle<<SyDDMain>> {
+  FontStyle plain
+  BackgroundColor $color_sydd_bg
+  BorderColor $color_sydd_main_border
+  BorderThickness 2
+  BorderStyle solid
+}
+
+skinparam rectangle<<SRS>> {
+  BackgroundColor $color_srs_bg
+  BorderColor $color_srs_border
+  BorderThickness 2
+  BorderStyle solid
+}
+
+skinparam rectangle<<SRSMain>> {
+  FontStyle plain
+  BackgroundColor $color_srs_bg
+  BorderColor $color_srs_border
+  BorderThickness 2
+  BorderStyle solid
+}
+
+skinparam component<<External>> {
+  BackgroundColor $color_external_component_bg
+  BorderColor $color_external_component_border
+  BorderThickness 2
+  BorderStyle dashed
+}
+
+
+skinparam rectangle<<FileLevel>> {
+  BackgroundColor #dbeafe
+  BorderColor #2b6cb0
+  BorderThickness 2
+}
+skinparam rectangle<<ClassLevel>> {
+  BackgroundColor #eff6ff
+  BorderColor #5b7fb6
+  BorderThickness 1
+}
+skinparam component<<FunctionLevel>> {
+  BackgroundColor #f8fbff
+  BorderColor #6b8bbd
+  BorderThickness 1
+}
+
+hide stereotype
+left to right direction
+title Function Call Decomposition: main/java/me/arnavpmr/lvc/gui/GuiLvcProjectManager.java
+skinparam packageStyle rectangle
+
+rectangle "GuiLvcProjectManager.java" <<FileLevel>> as file_GuiLvcProjectManager {
+  rectangle "Top-Level Functions" <<ClassLevel>> as globals_GuiLvcProjectManager {
+    component "GuiLvcProjectManager.java::<b>GuiLvcProjectManager()</b>" <<FunctionLevel>> as m_1
+    component "GuiLvcProjectManager.java::<b>addFallbackBranchName()</b>" <<FunctionLevel>> as m_2
+    component "GuiLvcProjectManager.java::<b>blurBranchOverlayInputs()</b>" <<FunctionLevel>> as m_3
+    component "GuiLvcProjectManager.java::<b>calculateButtonRows()</b>" <<FunctionLevel>> as m_4
+    component "GuiLvcProjectManager.java::<b>canUndoCommit()</b>" <<FunctionLevel>> as m_5
+    component "GuiLvcProjectManager.java::<b>closeBranchActionMenu()</b>" <<FunctionLevel>> as m_6
+    component "GuiLvcProjectManager.java::<b>closeBranchDropdown()</b>" <<FunctionLevel>> as m_7
+    component "GuiLvcProjectManager.java::<b>createBranchControls()</b>" <<FunctionLevel>> as m_8
+    component "GuiLvcProjectManager.java::<b>createButton()</b>" <<FunctionLevel>> as m_9
+    component "GuiLvcProjectManager.java::<b>createButtonWidget()</b>" <<FunctionLevel>> as m_10
+    component "GuiLvcProjectManager.java::<b>createListWidget()</b>" <<FunctionLevel>> as m_11
+    component "GuiLvcProjectManager.java::<b>createRightButton()</b>" <<FunctionLevel>> as m_12
+    component "GuiLvcProjectManager.java::<b>createSidebarButtons()</b>" <<FunctionLevel>> as m_13
+    component "GuiLvcProjectManager.java::<b>createWrappedButtonRow()</b>" <<FunctionLevel>> as m_14
+    component "GuiLvcProjectManager.java::<b>currentBranchDropdownName()</b>" <<FunctionLevel>> as m_15
+    component "GuiLvcProjectManager.java::<b>currentCheckedBranchName()</b>" <<FunctionLevel>> as m_16
+    component "GuiLvcProjectManager.java::<b>drawButtons()</b>" <<FunctionLevel>> as m_17
+    component "GuiLvcProjectManager.java::<b>drawTextFields()</b>" <<FunctionLevel>> as m_18
+    component "GuiLvcProjectManager.java::<b>ellipsizeTitleProjectName()</b>" <<FunctionLevel>> as m_19
+    component "GuiLvcProjectManager.java::<b>focusHistoryCommitAfterNextRefresh()</b>" <<FunctionLevel>> as m_20
+    component "GuiLvcProjectManager.java::<b>getBottomButtonY()</b>" <<FunctionLevel>> as m_21
+    component "GuiLvcProjectManager.java::<b>getBrowserHeight()</b>" <<FunctionLevel>> as m_22
+    component "GuiLvcProjectManager.java::<b>getBrowserWidth()</b>" <<FunctionLevel>> as m_23
+    component "GuiLvcProjectManager.java::<b>getButtonRowsHeight()</b>" <<FunctionLevel>> as m_24
+    component "GuiLvcProjectManager.java::<b>getButtonWidth()</b>" <<FunctionLevel>> as m_25
+    component "GuiLvcProjectManager.java::<b>getContentBottomY()</b>" <<FunctionLevel>> as m_26
+    component "GuiLvcProjectManager.java::<b>getContentTopY()</b>" <<FunctionLevel>> as m_27
+    component "GuiLvcProjectManager.java::<b>getHistoryPanelVisibleLeftX()</b>" <<FunctionLevel>> as m_28
+    component "GuiLvcProjectManager.java::<b>getHistoryPanelWidth()</b>" <<FunctionLevel>> as m_29
+    component "GuiLvcProjectManager.java::<b>getHistoryPanelX()</b>" <<FunctionLevel>> as m_30
+    component "GuiLvcProjectManager.java::<b>getInfoPanelHeight()</b>" <<FunctionLevel>> as m_31
+    component "GuiLvcProjectManager.java::<b>getRightAlignedActionX()</b>" <<FunctionLevel>> as m_32
+    component "GuiLvcProjectManager.java::<b>getSelectionListener()</b>" <<FunctionLevel>> as m_33
+    component "GuiLvcProjectManager.java::<b>getSidebarActionsY()</b>" <<FunctionLevel>> as m_34
+    component "GuiLvcProjectManager.java::<b>getSidebarWidth()</b>" <<FunctionLevel>> as m_35
+    component "GuiLvcProjectManager.java::<b>getSidebarX()</b>" <<FunctionLevel>> as m_36
+    component "GuiLvcProjectManager.java::<b>handleHotkeyAction()</b>" <<FunctionLevel>> as m_37
+    component "GuiLvcProjectManager.java::<b>handleHotkeyUndoLastSave()</b>" <<FunctionLevel>> as m_38
+    component "GuiLvcProjectManager.java::<b>hasHistory()</b>" <<FunctionLevel>> as m_39
+    component "GuiLvcProjectManager.java::<b>initGui()</b>" <<FunctionLevel>> as m_40
+    component "GuiLvcProjectManager.java::<b>isDulledAction()</b>" <<FunctionLevel>> as m_41
+    component "GuiLvcProjectManager.java::<b>isMouseOverBranchDropdownButton()</b>" <<FunctionLevel>> as m_42
+    component "GuiLvcProjectManager.java::<b>isRightAlignedAction()</b>" <<FunctionLevel>> as m_43
+    component "GuiLvcProjectManager.java::<b>onMouseClicked()</b>" <<FunctionLevel>> as m_44
+    component "GuiLvcProjectManager.java::<b>onSelectionChange()</b>" <<FunctionLevel>> as m_45
+    component "GuiLvcProjectManager.java::<b>onTaskAborted()</b>" <<FunctionLevel>> as m_46
+    component "GuiLvcProjectManager.java::<b>onTaskCompleted()</b>" <<FunctionLevel>> as m_47
+    component "GuiLvcProjectManager.java::<b>openBranchActionMenuFromDropdown()</b>" <<FunctionLevel>> as m_48
+    component "GuiLvcProjectManager.java::<b>projectTitle()</b>" <<FunctionLevel>> as m_49
+    component "GuiLvcProjectManager.java::<b>refreshHistory()</b>" <<FunctionLevel>> as m_50
+    component "GuiLvcProjectManager.java::<b>refreshRepositoryState()</b>" <<FunctionLevel>> as m_51
+    component "GuiLvcProjectManager.java::<b>setBranchNames()</b>" <<FunctionLevel>> as m_52
+    component "GuiLvcProjectManager.java::<b>syncBranchDropdownSelection()</b>" <<FunctionLevel>> as m_53
+    component "GuiLvcProjectManager.java::<b>updateTitle()</b>" <<FunctionLevel>> as m_54
+  }
+}
+
+cloud "WidgetLvcBranchActionMenu()" as ext_31
+cloud "WidgetLvcBranchControls()" as ext_6
+cloud "WidgetLvcCommitHistoryList()" as ext_14
+cloud "WidgetLvcCommitMetadataPanel()" as ext_24
+cloud "addButton()" as ext_12
+cloud "blurSearch()" as ext_2
+cloud "buttonListener()" as ext_8
+cloud "clamp()" as ext_19
+cloud "closePopup()" as ext_5
+cloud "contains()" as ext_1
+cloud "debug()" as ext_46
+cloud "focusCommitAfterNextRefresh()" as ext_18
+cloud "focusTrackingOverlay()" as ext_21
+cloud "getDropdownHeight()" as ext_35
+cloud "getDropdownWidth()" as ext_34
+cloud "getDropdownX()" as ext_32
+cloud "getDropdownY()" as ext_33
+cloud "getLabel()" as ext_7
+cloud "getWidth()" as ext_3
+cloud "handleButton()" as ext_22
+cloud "handleModalClick()" as ext_28
+cloud "headPointerName()" as ext_41
+cloud "icon()" as ext_13
+cloud "id()" as ext_4
+cloud "isDetachedHead()" as ext_38
+cloud "isMouseOver()" as ext_27
+cloud "isMouseOverDropdownButton()" as ext_26
+cloud "listCommits()" as ext_36
+cloud "listLocalBranches()" as ext_42
+cloud "loadInitialTrackingOverlay()" as ext_25
+cloud "of()" as ext_37
+cloud "preferredCheckoutBranchName()" as ext_40
+cloud "prepareHotkeyAction()" as ext_20
+cloud "promptDeleteLatestVersion()" as ext_23
+cloud "remoteOriginUrl()" as ext_39
+cloud "render()" as ext_17
+cloud "renderPopup()" as ext_16
+cloud "resetScroll()" as ext_29
+cloud "setBranches()" as ext_43
+cloud "setDetachedHead()" as ext_11
+cloud "setHeadBranch()" as ext_45
+cloud "setPosition()" as ext_15
+cloud "setPullEnabled()" as ext_10
+cloud "setPushEnabled()" as ext_9
+cloud "setSelectedBranch()" as ext_44
+cloud "verifier()" as ext_30
+
+m_1 --> m_54
+m_2 --> ext_1
+m_3 --> ext_2
+m_4 <--> m_28
+m_4 <--> m_25
+m_4 <--> m_43
+m_4 <--> m_32
+m_4 --> ext_3
+m_5 --> ext_4
+m_7 --> ext_5
+m_8 --> ext_6
+m_8 --> ext_7
+m_8 <--> m_15
+m_8 <--> m_16
+m_8 --> ext_8
+m_8 --> ext_9
+m_8 --> ext_10
+m_8 --> ext_11
+m_9 <--> m_10
+m_9 --> ext_12
+m_9 --> ext_8
+m_9 --> ext_3
+m_10 --> ext_7
+m_10 --> ext_13
+m_10 <--> m_41
+m_11 --> ext_14
+m_11 <--> m_23
+m_11 <--> m_22
+m_12 <--> m_10
+m_12 --> ext_3
+m_12 --> ext_12
+m_12 --> ext_8
+m_13 <--> m_34
+m_13 <--> m_10
+m_13 --> ext_3
+m_13 <--> m_36
+m_13 --> ext_12
+m_13 --> ext_8
+m_14 <--> m_28
+m_14 <--> m_25
+m_14 <--> m_43
+m_14 <--> m_32
+m_14 <--> m_12
+m_14 <--> m_9
+m_14 --> ext_3
+m_14 --> ext_15
+m_15 --> ext_1
+m_16 --> ext_1
+m_16 <--> m_15
+m_17 --> m_17
+m_18 --> m_18
+m_18 --> ext_16
+m_18 --> ext_17
+m_19 <--> m_49
+m_20 --> ext_18
+m_21 <--> m_24
+m_22 <--> m_26
+m_22 <--> m_27
+m_23 <--> m_29
+m_25 <--> m_10
+m_25 --> ext_3
+m_26 <--> m_21
+m_27 <--> m_24
+m_28 <--> m_30
+m_29 <--> m_36
+m_29 <--> m_30
+m_31 <--> m_34
+m_31 <--> m_27
+m_32 <--> m_36
+m_32 <--> m_35
+m_32 <--> m_28
+m_34 <--> m_26
+m_34 <--> m_27
+m_35 --> ext_19
+m_36 <--> m_35
+m_37 --> ext_20
+m_37 --> ext_21
+m_37 --> ext_22
+m_38 --> ext_20
+m_38 --> ext_21
+m_38 --> ext_23
+m_40 --> m_51
+m_40 <--> m_8
+m_40 <--> m_4
+m_40 <--> m_30
+m_40 <--> m_27
+m_40 --> m_40
+m_40 --> m_50
+m_40 --> ext_24
+m_40 <--> m_36
+m_40 <--> m_35
+m_40 <--> m_31
+m_40 --> m_14
+m_40 <--> m_21
+m_40 --> m_13
+m_40 --> ext_25
+m_42 --> ext_26
+m_44 --> ext_27
+m_44 <--> m_44
+m_44 <--> m_42
+m_44 --> m_6
+m_44 --> ext_28
+m_45 --> ext_4
+m_45 --> ext_29
+m_47 --> ext_30
+m_48 --> m_6
+m_48 --> m_3
+m_48 --> ext_31
+m_48 --> ext_32
+m_48 --> ext_33
+m_48 --> ext_34
+m_48 --> ext_35
+m_48 --> m_7
+m_50 --> ext_36
+m_50 --> m_50
+m_50 --> ext_37
+m_50 --> ext_29
+m_51 --> ext_37
+m_51 --> ext_38
+m_51 --> ext_39
+m_51 --> ext_40
+m_51 --> ext_41
+m_51 --> m_52
+m_51 --> ext_42
+m_51 --> m_54
+m_52 --> ext_1
+m_52 --> m_2
+m_52 --> m_53
+m_53 --> ext_43
+m_53 --> ext_44
+m_53 <--> m_15
+m_53 --> ext_45
+m_53 <--> m_16
+m_53 --> ext_11
+m_54 <--> m_19
+m_54 --> ext_46
+@enduml

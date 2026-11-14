@@ -11,7 +11,7 @@ branches, and return to an earlier state without using Git commands.
 ## Install
 
 1. Install Fabric Loader for Minecraft 26.2.
-2. Install MaLiLib 0.29.2 or higher.
+2. Install MaLiLib 0.29.6 or higher.
 3. Remove or disable Litematica. Gitmatica replaces it, so do not load both
    mods together.
 4. Download Gitmatica from the

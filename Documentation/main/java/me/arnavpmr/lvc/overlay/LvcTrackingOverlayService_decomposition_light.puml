@@ -1,0 +1,532 @@
+@startuml
+
+'
+' Light theme
+'
+
+'
+' Colors
+'
+!$color_bg = "#FFFFFF"
+!$color_fg = "#000000"
+!$color_arrow = "#6b7280"
+
+!$color_primary = "#333333"
+!$color_sydd_bg = "#f0f7ff"
+!$color_sydd_border = "#a9baccff"
+!$color_sydd_main_border = "#2b6cb0"
+
+!$color_srs_bg = "#fffbea"
+!$color_srs_border = "#b7791f"
+
+!$color_component_bg = "#e2e8f0"
+!$color_component_border = "#4a5568"
+!$color_external_component_bg = "#8eb2c0"
+!$color_external_component_border = "#355360"
+
+skinparam {
+  BackgroundColor $color_bg
+
+  DefaultFontName "Segoe UI"
+  DefaultFontColor $color_fg
+
+  ArrowColor $color_arrow
+  ArrowFontSize 10
+  ArrowFontStyle bold
+
+  RectangleBackgroundColor $color_bg
+  RectangleBorderColor $color_primary
+  RectangleBorderThickness 2
+
+  ComponentBackgroundColor $color_sydd_bg
+  ComponentBorderColor $color_sydd_main_border
+  ComponentBorderThickness 2
+
+  ComponentStereotypeFontColor $color_fg
+  Shadowing false
+}
+
+skinparam rectangle<<ZC>> {
+  BackgroundColor $color_bg
+  BorderColor $color_primary
+  BorderThickness 2
+}
+
+skinparam rectangle<<SyDD>> {
+  BackgroundColor $color_sydd_bg
+  BorderColor $color_sydd_border
+  BorderThickness 2
+  BorderStyle dashed
+}
+
+skinparam rectangle<<SyDDMain>> {
+  FontStyle plain
+  BackgroundColor $color_sydd_bg
+  BorderColor $color_sydd_main_border
+  BorderThickness 2
+  BorderStyle solid
+}
+
+skinparam rectangle<<SRS>> {
+  BackgroundColor $color_srs_bg
+  BorderColor $color_srs_border
+  BorderThickness 2
+  BorderStyle solid
+}
+
+skinparam rectangle<<SRSMain>> {
+  FontStyle plain
+  BackgroundColor $color_srs_bg
+  BorderColor $color_srs_border
+  BorderThickness 2
+  BorderStyle solid
+}
+
+skinparam component<<External>> {
+  BackgroundColor $color_external_component_bg
+  BorderColor $color_external_component_border
+  BorderThickness 2
+  BorderStyle dashed
+}
+
+
+skinparam rectangle<<FileLevel>> {
+  BackgroundColor #dbeafe
+  BorderColor #2b6cb0
+  BorderThickness 2
+}
+skinparam rectangle<<ClassLevel>> {
+  BackgroundColor #eff6ff
+  BorderColor #5b7fb6
+  BorderThickness 1
+}
+skinparam component<<FunctionLevel>> {
+  BackgroundColor #f8fbff
+  BorderColor #6b8bbd
+  BorderThickness 1
+}
+
+hide stereotype
+left to right direction
+title Function Call Decomposition: main/java/me/arnavpmr/lvc/overlay/LvcTrackingOverlayService.java
+skinparam packageStyle rectangle
+
+rectangle "LvcTrackingOverlayService.java" <<FileLevel>> as file_LvcTrackingOverlayService {
+  rectangle "Top-Level Functions" <<ClassLevel>> as globals_LvcTrackingOverlayService {
+    component "LvcTrackingOverlayService.java::<b>LvcTrackingOverlayService()</b>" <<FunctionLevel>> as m_1
+    component "LvcTrackingOverlayService.java::<b>OverlayTarget()</b>" <<FunctionLevel>> as m_2
+    component "LvcTrackingOverlayService.java::<b>activeEntryIfCurrent()</b>" <<FunctionLevel>> as m_3
+    component "LvcTrackingOverlayService.java::<b>addProtectedCacheFile()</b>" <<FunctionLevel>> as m_4
+    component "LvcTrackingOverlayService.java::<b>addSemanticTrackingOverlay()</b>" <<FunctionLevel>> as m_5
+    component "LvcTrackingOverlayService.java::<b>addSemanticTrackingOverlayForRevision()</b>" <<FunctionLevel>> as m_6
+    component "LvcTrackingOverlayService.java::<b>addTrackingOverlay()</b>" <<FunctionLevel>> as m_7
+    component "LvcTrackingOverlayService.java::<b>attachCompletionListener()</b>" <<FunctionLevel>> as m_8
+    component "LvcTrackingOverlayService.java::<b>blockPosToList()</b>" <<FunctionLevel>> as m_9
+    component "LvcTrackingOverlayService.java::<b>cacheFileToken()</b>" <<FunctionLevel>> as m_10
+    component "LvcTrackingOverlayService.java::<b>cacheTrackingOverlayOrigin()</b>" <<FunctionLevel>> as m_11
+    component "LvcTrackingOverlayService.java::<b>closeTrackingOverlay()</b>" <<FunctionLevel>> as m_12
+    component "LvcTrackingOverlayService.java::<b>containsPath()</b>" <<FunctionLevel>> as m_13
+    component "LvcTrackingOverlayService.java::<b>createSitePlacementAtCurrentPlayer()</b>" <<FunctionLevel>> as m_14
+    component "LvcTrackingOverlayService.java::<b>currentOverlayDescriptor()</b>" <<FunctionLevel>> as m_15
+    component "LvcTrackingOverlayService.java::<b>currentOverlayTarget()</b>" <<FunctionLevel>> as m_16
+    component "LvcTrackingOverlayService.java::<b>currentPlacementDimension()</b>" <<FunctionLevel>> as m_17
+    component "LvcTrackingOverlayService.java::<b>currentPlayerBlockPosForPlacement()</b>" <<FunctionLevel>> as m_18
+    component "LvcTrackingOverlayService.java::<b>currentSemanticTrackingCacheFile()</b>" <<FunctionLevel>> as m_19
+    component "LvcTrackingOverlayService.java::<b>defaultSemanticTrackingCacheFile()</b>" <<FunctionLevel>> as m_20
+    component "LvcTrackingOverlayService.java::<b>descriptorForExistingPlacement()</b>" <<FunctionLevel>> as m_21
+    component "LvcTrackingOverlayService.java::<b>descriptorMatchesTarget()</b>" <<FunctionLevel>> as m_22
+    component "LvcTrackingOverlayService.java::<b>entryMatchesTarget()</b>" <<FunctionLevel>> as m_23
+    component "LvcTrackingOverlayService.java::<b>findMatchingTrackingPlacement()</b>" <<FunctionLevel>> as m_24
+    component "LvcTrackingOverlayService.java::<b>findTrackingPlacement()</b>" <<FunctionLevel>> as m_25
+    component "LvcTrackingOverlayService.java::<b>findTrackingPlacementByCacheFile()</b>" <<FunctionLevel>> as m_26
+    component "LvcTrackingOverlayService.java::<b>findTrackingPlacementByRepository()</b>" <<FunctionLevel>> as m_27
+    component "LvcTrackingOverlayService.java::<b>findTrackingPlacementUnsafe()</b>" <<FunctionLevel>> as m_28
+    component "LvcTrackingOverlayService.java::<b>focusTrackingOverlay()</b>" <<FunctionLevel>> as m_29
+    component "LvcTrackingOverlayService.java::<b>focusTrackingOverlayInternal()</b>" <<FunctionLevel>> as m_30
+    component "LvcTrackingOverlayService.java::<b>getReusableSemanticTrackingOverlay()</b>" <<FunctionLevel>> as m_31
+    component "LvcTrackingOverlayService.java::<b>hasTrackedGitChanges()</b>" <<FunctionLevel>> as m_32
+    component "LvcTrackingOverlayService.java::<b>isCurrentTrackingCacheFileName()</b>" <<FunctionLevel>> as m_33
+    component "LvcTrackingOverlayService.java::<b>isCurrentTrackingOverlayLoaded()</b>" <<FunctionLevel>> as m_34
+    component "LvcTrackingOverlayService.java::<b>isGeneratedTrackingCacheFileName()</b>" <<FunctionLevel>> as m_35
+    component "LvcTrackingOverlayService.java::<b>isMatchingTrackingPlacement()</b>" <<FunctionLevel>> as m_36
+    component "LvcTrackingOverlayService.java::<b>isSemanticTrackingCacheCurrent()</b>" <<FunctionLevel>> as m_37
+    component "LvcTrackingOverlayService.java::<b>isSemanticTrackingCachePath()</b>" <<FunctionLevel>> as m_38
+    component "LvcTrackingOverlayService.java::<b>isSemanticTrackingPlacement()</b>" <<FunctionLevel>> as m_39
+    component "LvcTrackingOverlayService.java::<b>isTrackingCacheForRepository()</b>" <<FunctionLevel>> as m_40
+    component "LvcTrackingOverlayService.java::<b>isWithinAnyBounds()</b>" <<FunctionLevel>> as m_41
+    component "LvcTrackingOverlayService.java::<b>loadTrackingOverlay()</b>" <<FunctionLevel>> as m_42
+    component "LvcTrackingOverlayService.java::<b>newSemanticTrackingCacheFile()</b>" <<FunctionLevel>> as m_43
+    component "LvcTrackingOverlayService.java::<b>overlayDescriptor()</b>" <<FunctionLevel>> as m_44
+    component "LvcTrackingOverlayService.java::<b>pathsEqual()</b>" <<FunctionLevel>> as m_45
+    component "LvcTrackingOverlayService.java::<b>persistedEntryIfCurrent()</b>" <<FunctionLevel>> as m_46
+    component "LvcTrackingOverlayService.java::<b>protectedSemanticTrackingCacheFiles()</b>" <<FunctionLevel>> as m_47
+    component "LvcTrackingOverlayService.java::<b>pruneSemanticTrackingCacheFiles()</b>" <<FunctionLevel>> as m_48
+    component "LvcTrackingOverlayService.java::<b>purgeSchematicWorldEntitiesForTrackingPlacement()</b>" <<FunctionLevel>> as m_49
+    component "LvcTrackingOverlayService.java::<b>readCommitManifest()</b>" <<FunctionLevel>> as m_50
+    component "LvcTrackingOverlayService.java::<b>readOverlayDescriptor()</b>" <<FunctionLevel>> as m_51
+    component "LvcTrackingOverlayService.java::<b>refreshVerifierIfCurrent()</b>" <<FunctionLevel>> as m_52
+    component "LvcTrackingOverlayService.java::<b>reloadLitematicaSchematic()</b>" <<FunctionLevel>> as m_53
+    component "LvcTrackingOverlayService.java::<b>rememberCurrentTrackingOverlayOrigin()</b>" <<FunctionLevel>> as m_54
+    component "LvcTrackingOverlayService.java::<b>removeOtherSemanticTrackingCacheOverlays()</b>" <<FunctionLevel>> as m_55
+    component "LvcTrackingOverlayService.java::<b>removeSemanticTrackingCacheOverlay()</b>" <<FunctionLevel>> as m_56
+    component "LvcTrackingOverlayService.java::<b>removeTrackingOverlay()</b>" <<FunctionLevel>> as m_57
+    component "LvcTrackingOverlayService.java::<b>requireCurrentOrCachedSitePlacement()</b>" <<FunctionLevel>> as m_58
+    component "LvcTrackingOverlayService.java::<b>requireSitePlacement()</b>" <<FunctionLevel>> as m_59
+    component "LvcTrackingOverlayService.java::<b>requireTrackingPlacement()</b>" <<FunctionLevel>> as m_60
+    component "LvcTrackingOverlayService.java::<b>resolveLootPreviewWorld()</b>" <<FunctionLevel>> as m_61
+    component "LvcTrackingOverlayService.java::<b>resolveSchematicEntityLookupRemoveByUuid()</b>" <<FunctionLevel>> as m_62
+    component "LvcTrackingOverlayService.java::<b>resolveSitePlacementForTrackingOverlay()</b>" <<FunctionLevel>> as m_63
+    component "LvcTrackingOverlayService.java::<b>restartVerifier()</b>" <<FunctionLevel>> as m_64
+    component "LvcTrackingOverlayService.java::<b>seedTrackingOverlayOrigin()</b>" <<FunctionLevel>> as m_65
+    component "LvcTrackingOverlayService.java::<b>semanticTrackingCacheDirectory()</b>" <<FunctionLevel>> as m_66
+    component "LvcTrackingOverlayService.java::<b>semanticTrackingCachePath()</b>" <<FunctionLevel>> as m_67
+    component "LvcTrackingOverlayService.java::<b>semanticTrackingMismatchColor()</b>" <<FunctionLevel>> as m_68
+    component "LvcTrackingOverlayService.java::<b>semanticTrackingOverlayColor()</b>" <<FunctionLevel>> as m_69
+    component "LvcTrackingOverlayService.java::<b>semanticTrackingRepositoryDirectory()</b>" <<FunctionLevel>> as m_70
+    component "LvcTrackingOverlayService.java::<b>shortCommitToken()</b>" <<FunctionLevel>> as m_71
+    component "LvcTrackingOverlayService.java::<b>sitePlacementFromOrigin()</b>" <<FunctionLevel>> as m_72
+    component "LvcTrackingOverlayService.java::<b>sitePlacementFromPlacement()</b>" <<FunctionLevel>> as m_73
+    component "LvcTrackingOverlayService.java::<b>trackOverlay()</b>" <<FunctionLevel>> as m_74
+    component "LvcTrackingOverlayService.java::<b>trackingOverlayDisplayName()</b>" <<FunctionLevel>> as m_75
+    component "LvcTrackingOverlayService.java::<b>trackingOverlayDisplayNameForCommit()</b>" <<FunctionLevel>> as m_76
+    component "LvcTrackingOverlayService.java::<b>trackingOverlayKey()</b>" <<FunctionLevel>> as m_77
+    component "LvcTrackingOverlayService.java::<b>trackingOverlayOrigin()</b>" <<FunctionLevel>> as m_78
+    component "LvcTrackingOverlayService.java::<b>trackingOverlayRevision()</b>" <<FunctionLevel>> as m_79
+    component "LvcTrackingOverlayService.java::<b>trackingPlacementEntityBounds()</b>" <<FunctionLevel>> as m_80
+    component "LvcTrackingOverlayService.java::<b>updateTrackingOverlayOrigin()</b>" <<FunctionLevel>> as m_81
+    component "LvcTrackingOverlayService.java::<b>updateTrackingOverlayOriginUnsafe()</b>" <<FunctionLevel>> as m_82
+    component "LvcTrackingOverlayService.java::<b>wrapExistingPlacement()</b>" <<FunctionLevel>> as m_83
+    component "LvcTrackingOverlayService.java::<b>writeAndReloadSemanticTrackingSchematic()</b>" <<FunctionLevel>> as m_84
+    component "LvcTrackingOverlayService.java::<b>writeOverlayDescriptor()</b>" <<FunctionLevel>> as m_85
+    component "LvcTrackingOverlayService.java::<b>writeSemanticTrackingCacheFile()</b>" <<FunctionLevel>> as m_86
+  }
+}
+
+cloud "LvcSitePlacement()" as ext_15
+cloud "LvcTrackingOverlay()" as ext_9
+cloud "LvcTrackingOverlayDescriptor()" as ext_29
+cloud "LvcTrackingOverlayEntry()" as ext_30
+cloud "LvcUserActionException()" as ext_35
+cloud "blockPosFromList()" as ext_4
+cloud "buildWorkingTreeSchematic()" as ext_42
+cloud "cacheFilePath()" as ext_31
+cloud "contains()" as ext_24
+cloud "debug()" as ext_8
+cloud "defaultSiteId()" as ext_16
+cloud "dimensionId()" as ext_6
+cloud "entry()" as ext_1
+cloud "getInstance()" as ext_18
+cloud "hasUncommittedChanges()" as ext_26
+cloud "hashIndexesLastModified()" as ext_28
+cloud "isActive()" as ext_40
+cloud "key()" as ext_39
+cloud "matches()" as ext_21
+cloud "matchesPlacement()" as ext_20
+cloud "normalize()" as ext_3
+cloud "of()" as ext_12
+cloud "origin()" as ext_5
+cloud "placement()" as ext_22
+cloud "put()" as ext_38
+cloud "putOrigin()" as ext_14
+cloud "read()" as ext_33
+cloud "readManifest()" as ext_25
+cloud "remove()" as ext_2
+cloud "removeOrigin()" as ext_34
+cloud "repositoryDirectory()" as ext_23
+cloud "reset()" as ext_37
+cloud "resolve()" as ext_19
+cloud "resolveCommit()" as ext_32
+cloud "resolveHead()" as ext_13
+cloud "resolveSemanticCaptureWorld()" as ext_36
+cloud "runDirectly()" as ext_7
+cloud "serializedName()" as ext_27
+cloud "setCompletionListener()" as ext_11
+cloud "site()" as ext_17
+cloud "verifier()" as ext_10
+cloud "write()" as ext_41
+
+m_3 --> ext_1
+m_3 <--> m_77
+m_3 <--> m_23
+m_3 --> ext_2
+m_4 <--> m_40
+m_4 --> ext_3
+m_4 <--> m_13
+m_5 --> ext_4
+m_5 --> ext_5
+m_5 --> ext_6
+m_5 <--> m_7
+m_5 --> m_74
+m_6 <--> m_44
+m_6 <--> m_5
+m_7 --> m_30
+m_7 --> ext_7
+m_7 --> ext_8
+m_7 --> ext_9
+m_8 --> ext_10
+m_8 --> ext_11
+m_9 --> ext_12
+m_10 --> ext_13
+m_10 <--> m_71
+m_11 --> ext_14
+m_11 <--> m_77
+m_12 --> m_57
+m_13 <--> m_45
+m_14 --> ext_15
+m_14 <--> m_17
+m_14 <--> m_9
+m_14 <--> m_18
+m_15 --> ext_13
+m_15 <--> m_44
+m_16 --> ext_13
+m_16 <--> m_50
+m_16 --> ext_16
+m_16 --> ext_17
+m_16 <--> m_76
+m_16 <--> m_19
+m_16 <--> m_24
+m_16 <--> m_17
+m_16 <--> m_15
+m_16 --> m_2
+m_16 --> ext_3
+m_17 --> ext_18
+m_17 --> ext_6
+m_18 --> ext_18
+m_19 <--> m_51
+m_19 --> ext_12
+m_19 --> ext_3
+m_19 <--> m_40
+m_19 <--> m_33
+m_20 <--> m_66
+m_20 --> ext_19
+m_20 --> ext_3
+m_21 <--> m_51
+m_21 --> ext_20
+m_21 <--> m_16
+m_21 <--> m_36
+m_21 --> ext_8
+m_22 --> ext_21
+m_23 <--> m_36
+m_23 --> ext_22
+m_23 <--> m_22
+m_23 <--> m_37
+m_23 --> ext_23
+m_24 <--> m_36
+m_25 <--> m_28
+m_25 --> m_11
+m_25 --> ext_2
+m_25 <--> m_77
+m_25 --> ext_8
+m_26 <--> m_45
+m_27 <--> m_40
+m_28 <--> m_77
+m_28 --> ext_1
+m_28 --> ext_24
+m_28 --> ext_22
+m_28 --> ext_2
+m_28 <--> m_27
+m_29 --> ext_24
+m_29 --> ext_8
+m_29 <--> m_70
+m_29 <--> m_77
+m_29 --> ext_1
+m_29 --> ext_22
+m_29 --> m_74
+m_29 <--> m_83
+m_29 <--> m_21
+m_29 --> m_30
+m_30 --> ext_8
+m_31 <--> m_32
+m_31 --> ext_8
+m_31 <--> m_77
+m_31 --> ext_25
+m_31 --> ext_16
+m_31 --> ext_17
+m_31 <--> m_37
+m_31 <--> m_19
+m_31 <--> m_75
+m_31 --> ext_1
+m_31 <--> m_36
+m_31 --> ext_22
+m_31 --> m_8
+m_31 --> ext_2
+m_31 <--> m_24
+m_31 <--> m_83
+m_31 --> m_74
+m_31 <--> m_15
+m_31 <--> m_17
+m_32 --> ext_26
+m_32 --> ext_8
+m_33 <--> m_10
+m_34 <--> m_37
+m_34 --> ext_25
+m_34 <--> m_19
+m_34 <--> m_75
+m_34 <--> m_24
+m_36 <--> m_45
+m_36 --> ext_24
+m_37 <--> m_51
+m_37 <--> m_19
+m_37 --> ext_13
+m_37 --> ext_27
+m_37 --> ext_19
+m_37 --> ext_25
+m_37 <--> m_76
+m_37 --> ext_28
+m_38 --> ext_3
+m_38 <--> m_35
+m_39 <--> m_38
+m_40 <--> m_70
+m_40 <--> m_77
+m_42 --> ext_25
+m_42 --> ext_16
+m_42 --> ext_17
+m_42 <--> m_63
+m_42 <--> m_75
+m_42 <--> m_61
+m_42 <--> m_84
+m_42 --> ext_4
+m_42 --> ext_5
+m_42 --> ext_6
+m_42 <--> m_7
+m_42 --> m_74
+m_42 <--> m_15
+m_43 <--> m_66
+m_43 --> ext_19
+m_43 <--> m_10
+m_43 --> ext_3
+m_44 --> ext_29
+m_44 --> ext_3
+m_44 --> ext_27
+m_45 --> ext_3
+m_46 <--> m_24
+m_46 <--> m_51
+m_46 <--> m_22
+m_46 <--> m_37
+m_46 --> ext_30
+m_46 <--> m_83
+m_47 --> m_4
+m_47 <--> m_51
+m_47 --> ext_31
+m_47 --> ext_18
+m_48 <--> m_66
+m_48 <--> m_35
+m_48 <--> m_13
+m_48 --> ext_8
+m_49 <--> m_80
+m_49 <--> m_41
+m_49 --> ext_18
+m_49 --> ext_8
+m_50 --> ext_32
+m_50 <--> m_50
+m_51 --> ext_33
+m_52 <--> m_16
+m_52 <--> m_3
+m_52 <--> m_46
+m_52 <--> m_64
+m_52 --> m_74
+m_52 --> ext_8
+m_53 --> ext_18
+m_54 <--> m_28
+m_54 --> m_11
+m_54 --> ext_8
+m_55 <--> m_40
+m_55 --> m_49
+m_55 --> ext_18
+m_55 --> ext_8
+m_56 <--> m_40
+m_56 --> m_49
+m_56 --> ext_18
+m_57 --> m_54
+m_57 --> ext_34
+m_57 <--> m_77
+m_57 --> ext_2
+m_57 --> ext_22
+m_57 --> m_49
+m_57 --> ext_18
+m_57 --> ext_8
+m_57 --> m_56
+m_58 <--> m_25
+m_58 <--> m_73
+m_58 --> ext_5
+m_58 <--> m_77
+m_58 <--> m_72
+m_58 --> ext_35
+m_59 <--> m_73
+m_59 <--> m_60
+m_60 <--> m_25
+m_60 --> ext_35
+m_61 --> ext_6
+m_61 --> ext_36
+m_62 --> ext_8
+m_63 <--> m_25
+m_63 <--> m_73
+m_63 --> ext_5
+m_63 <--> m_77
+m_63 <--> m_72
+m_63 <--> m_14
+m_63 --> ext_14
+m_63 --> ext_4
+m_64 --> m_30
+m_64 --> ext_22
+m_64 --> ext_6
+m_64 --> ext_7
+m_64 --> ext_37
+m_64 --> ext_8
+m_64 --> ext_9
+m_65 --> m_11
+m_65 --> ext_4
+m_65 --> ext_5
+m_66 --> ext_3
+m_66 --> ext_19
+m_67 <--> m_19
+m_67 <--> m_20
+m_70 <--> m_38
+m_70 --> ext_3
+m_72 --> ext_15
+m_72 <--> m_17
+m_72 <--> m_9
+m_73 <--> m_72
+m_74 --> m_11
+m_74 --> ext_22
+m_74 --> ext_38
+m_74 <--> m_77
+m_74 --> ext_30
+m_74 <--> m_47
+m_74 <--> m_85
+m_74 --> m_55
+m_74 --> m_48
+m_75 --> ext_13
+m_75 <--> m_76
+m_76 <--> m_71
+m_77 --> ext_39
+m_78 <--> m_25
+m_79 --> ext_1
+m_79 <--> m_77
+m_79 --> ext_22
+m_79 <--> m_51
+m_79 --> ext_20
+m_79 --> ext_27
+m_81 <--> m_82
+m_81 --> ext_2
+m_81 <--> m_77
+m_81 --> ext_8
+m_82 <--> m_77
+m_82 --> ext_1
+m_82 --> ext_22
+m_82 --> ext_24
+m_82 --> ext_2
+m_82 <--> m_27
+m_82 --> ext_8
+m_82 <--> m_83
+m_82 --> m_74
+m_82 <--> m_21
+m_83 --> ext_40
+m_83 --> ext_9
+m_84 <--> m_86
+m_84 --> m_57
+m_84 <--> m_53
+m_85 --> ext_41
+m_86 --> ext_42
+m_86 <--> m_86
+@enduml

@@ -1,0 +1,260 @@
+@startuml
+
+'
+' Light theme
+'
+
+'
+' Colors
+'
+!$color_bg = "#FFFFFF"
+!$color_fg = "#000000"
+!$color_arrow = "#6b7280"
+
+!$color_primary = "#333333"
+!$color_sydd_bg = "#f0f7ff"
+!$color_sydd_border = "#a9baccff"
+!$color_sydd_main_border = "#2b6cb0"
+
+!$color_srs_bg = "#fffbea"
+!$color_srs_border = "#b7791f"
+
+!$color_component_bg = "#e2e8f0"
+!$color_component_border = "#4a5568"
+!$color_external_component_bg = "#8eb2c0"
+!$color_external_component_border = "#355360"
+
+skinparam {
+  BackgroundColor $color_bg
+
+  DefaultFontName "Segoe UI"
+  DefaultFontColor $color_fg
+
+  ArrowColor $color_arrow
+  ArrowFontSize 10
+  ArrowFontStyle bold
+
+  RectangleBackgroundColor $color_bg
+  RectangleBorderColor $color_primary
+  RectangleBorderThickness 2
+
+  ComponentBackgroundColor $color_sydd_bg
+  ComponentBorderColor $color_sydd_main_border
+  ComponentBorderThickness 2
+
+  ComponentStereotypeFontColor $color_fg
+  Shadowing false
+}
+
+skinparam rectangle<<ZC>> {
+  BackgroundColor $color_bg
+  BorderColor $color_primary
+  BorderThickness 2
+}
+
+skinparam rectangle<<SyDD>> {
+  BackgroundColor $color_sydd_bg
+  BorderColor $color_sydd_border
+  BorderThickness 2
+  BorderStyle dashed
+}
+
+skinparam rectangle<<SyDDMain>> {
+  FontStyle plain
+  BackgroundColor $color_sydd_bg
+  BorderColor $color_sydd_main_border
+  BorderThickness 2
+  BorderStyle solid
+}
+
+skinparam rectangle<<SRS>> {
+  BackgroundColor $color_srs_bg
+  BorderColor $color_srs_border
+  BorderThickness 2
+  BorderStyle solid
+}
+
+skinparam rectangle<<SRSMain>> {
+  FontStyle plain
+  BackgroundColor $color_srs_bg
+  BorderColor $color_srs_border
+  BorderThickness 2
+  BorderStyle solid
+}
+
+skinparam component<<External>> {
+  BackgroundColor $color_external_component_bg
+  BorderColor $color_external_component_border
+  BorderThickness 2
+  BorderStyle dashed
+}
+
+
+skinparam rectangle<<FileLevel>> {
+  BackgroundColor #dbeafe
+  BorderColor #2b6cb0
+  BorderThickness 2
+}
+skinparam rectangle<<ClassLevel>> {
+  BackgroundColor #eff6ff
+  BorderColor #5b7fb6
+  BorderThickness 1
+}
+skinparam component<<FunctionLevel>> {
+  BackgroundColor #f8fbff
+  BorderColor #6b8bbd
+  BorderThickness 1
+}
+
+hide stereotype
+left to right direction
+title Function Call Decomposition: main/java/me/arnavpmr/lvc/git/LvcSemanticMergeEngine.java
+skinparam packageStyle rectangle
+
+rectangle "LvcSemanticMergeEngine.java" <<FileLevel>> as file_LvcSemanticMergeEngine {
+  rectangle "Top-Level Functions" <<ClassLevel>> as globals_LvcSemanticMergeEngine {
+    component "LvcSemanticMergeEngine.java::<b>LvcMergeBlockPayload()</b>" <<FunctionLevel>> as m_1
+    component "LvcSemanticMergeEngine.java::<b>LvcMergeChunkRef()</b>" <<FunctionLevel>> as m_2
+    component "LvcSemanticMergeEngine.java::<b>LvcMergeChunkResult()</b>" <<FunctionLevel>> as m_3
+    component "LvcSemanticMergeEngine.java::<b>LvcMergeSiteResult()</b>" <<FunctionLevel>> as m_4
+    component "LvcSemanticMergeEngine.java::<b>LvcSemanticMergeEngine()</b>" <<FunctionLevel>> as m_5
+    component "LvcSemanticMergeEngine.java::<b>LvcSemanticMergeResult()</b>" <<FunctionLevel>> as m_6
+    component "LvcSemanticMergeEngine.java::<b>blockEntityNbt()</b>" <<FunctionLevel>> as m_7
+    component "LvcSemanticMergeEngine.java::<b>canonicalState()</b>" <<FunctionLevel>> as m_8
+    component "LvcSemanticMergeEngine.java::<b>chooseEntityPayload()</b>" <<FunctionLevel>> as m_9
+    component "LvcSemanticMergeEngine.java::<b>chooseManifestMetadata()</b>" <<FunctionLevel>> as m_10
+    component "LvcSemanticMergeEngine.java::<b>choosePayload()</b>" <<FunctionLevel>> as m_11
+    component "LvcSemanticMergeEngine.java::<b>chooseSameTrackedRef()</b>" <<FunctionLevel>> as m_12
+    component "LvcSemanticMergeEngine.java::<b>chunkRef()</b>" <<FunctionLevel>> as m_13
+    component "LvcSemanticMergeEngine.java::<b>compatibleChunks()</b>" <<FunctionLevel>> as m_14
+    component "LvcSemanticMergeEngine.java::<b>entityPayloadEquals()</b>" <<FunctionLevel>> as m_15
+    component "LvcSemanticMergeEngine.java::<b>merge()</b>" <<FunctionLevel>> as m_16
+    component "LvcSemanticMergeEngine.java::<b>mergeChunkContent()</b>" <<FunctionLevel>> as m_17
+    component "LvcSemanticMergeEngine.java::<b>mergeChunkRef()</b>" <<FunctionLevel>> as m_18
+    component "LvcSemanticMergeEngine.java::<b>mergeSite()</b>" <<FunctionLevel>> as m_19
+    component "LvcSemanticMergeEngine.java::<b>payloadsByMaskIndex()</b>" <<FunctionLevel>> as m_20
+    component "LvcSemanticMergeEngine.java::<b>resolveChunkRef()</b>" <<FunctionLevel>> as m_21
+    component "LvcSemanticMergeEngine.java::<b>resolvedSite()</b>" <<FunctionLevel>> as m_22
+    component "LvcSemanticMergeEngine.java::<b>sameRefs()</b>" <<FunctionLevel>> as m_23
+    component "LvcSemanticMergeEngine.java::<b>sitesById()</b>" <<FunctionLevel>> as m_24
+    component "LvcSemanticMergeEngine.java::<b>trackedPayloadEquals()</b>" <<FunctionLevel>> as m_25
+  }
+}
+
+cloud "BlockEntityRecord()" as ext_18
+cloud "LvcManifest()" as ext_16
+cloud "LvcMergeConflictException()" as ext_6
+cloud "blockEntities()" as ext_29
+cloud "blockState()" as ext_2
+cloud "blockStateAtTrackedOrdinal()" as ext_31
+cloud "canonicalNbt()" as ext_12
+cloud "canonicalTrackedBlockState()" as ext_1
+cloud "debug()" as ext_4
+cloud "encode()" as ext_5
+cloud "encodeHashContent()" as ext_20
+cloud "encodeStorageBytes()" as ext_24
+cloud "encodeTrackedContent()" as ext_22
+cloud "ensureObject()" as ext_25
+cloud "ensureSiteObjects()" as ext_27
+cloud "entities()" as ext_3
+cloud "fromTrackedContent()" as ext_19
+cloud "id()" as ext_14
+cloud "index()" as ext_30
+cloud "objectId()" as ext_21
+cloud "of()" as ext_26
+cloud "put()" as ext_28
+cloud "readChunk()" as ext_17
+cloud "readCommitManifest()" as ext_13
+cloud "sizeX()" as ext_8
+cloud "sizeY()" as ext_9
+cloud "sizeZ()" as ext_10
+cloud "trackedHashesForComparison()" as ext_7
+cloud "trackedMask()" as ext_11
+cloud "withHashRefs()" as ext_15
+cloud "writeObjectIfMissing()" as ext_23
+
+m_1 <--> m_7
+m_8 --> ext_1
+m_8 --> ext_2
+m_9 --> ext_3
+m_9 <--> m_15
+m_9 --> ext_4
+m_10 --> ext_5
+m_10 --> ext_6
+m_11 <--> m_25
+m_11 --> ext_4
+m_11 <--> m_8
+m_11 <--> m_7
+m_11 --> ext_6
+m_13 --> ext_7
+m_13 --> m_2
+m_14 --> ext_8
+m_14 --> ext_9
+m_14 --> ext_10
+m_14 --> ext_11
+m_15 --> ext_12
+m_16 --> ext_13
+m_16 <--> m_10
+m_16 <--> m_24
+m_16 <--> m_19
+m_16 --> ext_14
+m_16 --> ext_15
+m_16 --> m_6
+m_16 --> ext_16
+m_17 --> ext_17
+m_17 <--> m_14
+m_17 <--> m_21
+m_17 <--> m_20
+m_17 --> ext_11
+m_17 <--> m_9
+m_17 <--> m_11
+m_17 --> ext_2
+m_17 <--> m_7
+m_17 --> ext_18
+m_17 --> ext_19
+m_17 --> ext_8
+m_17 --> ext_9
+m_17 --> ext_10
+m_17 --> ext_20
+m_17 --> ext_21
+m_17 --> ext_22
+m_17 --> ext_23
+m_17 --> ext_24
+m_17 --> ext_4
+m_17 --> m_2
+m_18 --> ext_25
+m_18 --> m_3
+m_18 <--> m_21
+m_18 <--> m_12
+m_18 <--> m_17
+m_19 --> m_4
+m_19 --> ext_26
+m_19 --> ext_27
+m_19 --> ext_7
+m_19 <--> m_23
+m_19 <--> m_22
+m_19 --> ext_14
+m_19 <--> m_13
+m_19 <--> m_18
+m_19 --> ext_28
+m_20 --> ext_11
+m_20 --> ext_29
+m_20 --> ext_28
+m_20 --> ext_30
+m_20 --> ext_12
+m_20 <--> m_1
+m_20 --> ext_31
+m_21 --> ext_6
+m_21 --> ext_25
+m_21 --> m_3
+m_22 --> ext_6
+m_22 --> ext_27
+m_22 --> m_4
+m_22 --> ext_26
+m_22 --> ext_7
+m_23 --> ext_7
+m_24 --> ext_28
+m_24 --> ext_14
+m_25 <--> m_8
+m_25 <--> m_7
+@enduml
