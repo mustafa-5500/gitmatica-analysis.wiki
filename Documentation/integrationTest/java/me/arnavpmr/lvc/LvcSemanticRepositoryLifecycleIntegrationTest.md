@@ -14,6 +14,10 @@
 - [semanticLossyCommitEmptiesPreviousBlockEntities](#semanticlossycommitemptiespreviousblockentities)
 - [semanticRepositoryCommitUpdatesOnlyChangedChunkReference](#semanticrepositorycommitupdatesonlychangedchunkreference)
 - [semanticRepositoryCommitPrunesReplacedObjectFromCurrentHead](#semanticrepositorycommitprunesreplacedobjectfromcurrenthead)
+- [semanticRepositoryCommitKeepsSharedLiveObjectCandidate](#semanticrepositorycommitkeepssharedliveobjectcandidate)
+- [semanticObjectPrunerAbortsBeforeDeletingWhenNewObjectIsMissing](#semanticobjectprunerabortsbeforedeletingwhennewobjectismissing)
+- [semanticRepositoryUpdateAreasChangesRegionsAndChunkRefs](#semanticrepositoryupdateareaschangesregionsandchunkrefs)
+- [See Also](#see-also)
 
 
 ## Usage

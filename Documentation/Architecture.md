@@ -241,7 +241,7 @@ Litematica class is replaced.
 | gui | [`MixinGuiSchematicSaveBase`](main/java/me/arnavpmr/lvc/mixin/gui/MixinGuiSchematicSaveBase.md) | `GuiSchematicSaveBase` | Adds the Create Project button that starts `LvcCreateProjectAction`. |
 | gui | [`MixinWidgetSchematicEntry`](main/java/me/arnavpmr/lvc/mixin/gui/widget/MixinWidgetSchematicEntry.md) | `WidgetSchematicEntry` | Replaces row buttons with manager/editor/export/close for tracking overlays. |
 | gui | [`MixinWidgetSchematicPlacement`](main/java/me/arnavpmr/lvc/mixin/gui/widget/MixinWidgetSchematicPlacement.md) | `WidgetSchematicPlacement` | Rebuilds the placement row buttons for tracking placements. |
-| gui | [`MixinBlockMismatchInfo`](main/java/me/arnavpmr/lvc/mixin/gui/widget/MixinBlockMismatchInfo.md) | `BlockMismatchInfo` | Relabels verifier columns as Before/After for tracking placements. |
+| gui | [`MixinBlockMismatchInfo`](main/java/me/arnavpmr/lvc/mixin/gui/widget/MixinBlockMismatchInfo.md) | `WidgetSchematicVerificationResult$BlockMismatchInfo` | Relabels verifier columns as Before/After for tracking placements. |
 | hotkey | [`MixinKeyCallbackHotkeys`](main/java/me/arnavpmr/lvc/mixin/hotkey/MixinKeyCallbackHotkeys.md) | `KeyCallbacks$KeyCallbackHotkeys` | The verifier hotkey opens the change viewer for tracking placements. |
 | render | [`MixinOverlayRenderer`](main/java/me/arnavpmr/lvc/mixin/render/MixinOverlayRenderer.md) | `OverlayRenderer` | Applies the change palette, keeps air visible, renames block-info headings. |
 | render | [`MixinChunkRendererSchematicVbo`](main/java/me/arnavpmr/lvc/mixin/render/MixinChunkRendererSchematicVbo.md) | `ChunkRendererSchematicVbo` | Derives overlay type and colour per block from semantic/verifier context. |
